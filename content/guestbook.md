@@ -81,7 +81,7 @@ build:
       const rawHtml = marked.parse(rawText);
       const cleanHtml = DOMPurify.sanitize(rawHtml, {
         // 禁止圖片、內嵌框架與表單，避免版面被惡意撐爆
-        FORBID_TAGS: ['img', 'iframe', 'object', 'embed', 'form', 'input', 'style'],
+        FORBID_TAGS: ['iframe', 'object', 'embed', 'form', 'input', 'style'],
         FORBID_ATTR: ['style', 'onerror', 'onload']
       });
 
