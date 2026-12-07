@@ -256,7 +256,7 @@
   cursor: pointer;
 }
 
-@media (max-width: 770px) {
+@media (max-width: 800px) {
   :root[data-theme="contrest"] .menu-toggle{
     display: block;
     margin-right: 2rem;

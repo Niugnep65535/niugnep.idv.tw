@@ -392,7 +392,7 @@
   cursor: pointer;
 }
 
-@media (max-width: 770px) {
+@media (max-width: 790px) {
   :root[data-theme="catppuccin"] .menu-toggle{
     display: block;
     margin-right: 2rem;

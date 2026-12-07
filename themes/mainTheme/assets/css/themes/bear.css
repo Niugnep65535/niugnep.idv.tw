@@ -1,0 +1,290 @@
+/* Bear Blog inspired palette and typography, applied only to this theme. */
+:root[data-theme="bear"] {
+    color-scheme: light;
+    --width: 720px;
+    --font-main: Verdana, sans-serif;
+    --font-secondary: Verdana, sans-serif;
+    --font-scale: 1em;
+    --background-color: #fff;
+    --heading-color: #222;
+    --text-color: #444;
+    --link-color: #3273dc;
+    --visited-color: #8b6fcb;
+    --code-background-color: #f2f2f2;
+    --code-color: #222;
+    --blockquote-color: #222;
+    --color-primary: var(--link-color);
+    --secondary-text-color: #888;
+    --chrome-bg: transparent;
+    --chrome-fg: var(--text-color);
+    --section-bg: transparent;
+    --font-family: var(--font-secondary);
+    --code-font-family: monospace;
+}
+
+:root[data-theme="bear"][data-color="dark"] {
+    color-scheme: dark;
+    --background-color: #01242e;
+    --heading-color: #eee;
+    --text-color: #ddd;
+    --link-color: #8cc2dd;
+    --visited-color: #b8a2e3;
+    --code-background-color: #000;
+    --code-color: #ddd;
+    --blockquote-color: #ccc;
+    --secondary-text-color: #9ca9aa;
+    --chrome-fg: var(--text-color);
+}
+
+:root[data-theme="bear"] body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+  max-width: calc(var(--width) + 40px);
+  background: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--font-secondary);
+  font-size: var(--font-scale);
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+:root[data-theme="bear"] main {
+  display: block;
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 1rem 0 2rem;
+  padding: 0;
+  line-height: 1.6;
+}
+
+:root[data-theme="bear"] #home-main { max-width: none; }
+
+:root[data-theme="bear"] h1,
+:root[data-theme="bear"] h2,
+:root[data-theme="bear"] h3,
+:root[data-theme="bear"] h4,
+:root[data-theme="bear"] h5,
+:root[data-theme="bear"] h6 {
+  color: var(--heading-color);
+  font-family: var(--font-main);
+}
+:root[data-theme="bear"] h1 { margin-bottom: 0.5rem; font-size: 2rem; }
+:root[data-theme="bear"] strong,
+:root[data-theme="bear"] b { color: var(--heading-color); }
+
+:root[data-theme="bear"] a {
+  color: var(--link-color);
+  cursor: pointer;
+  text-decoration: none;
+}
+:root[data-theme="bear"] a:hover { text-decoration: underline; }
+:root[data-theme="bear"] a:focus-visible,
+:root[data-theme="bear"] button:focus-visible,
+:root[data-theme="bear"] input:focus-visible,
+:root[data-theme="bear"] textarea:focus-visible,
+:root[data-theme="bear"] select:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 3px;
+}
+
+:root[data-theme="bear"] header,
+:root[data-theme="bear"] footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+:root[data-theme="bear"] #header {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 0.75rem;
+  margin-right: auto;
+}
+:root[data-theme="bear"] #logo {
+  z-index: 1001;
+  margin-right: auto;
+  padding: 0.5rem 0;
+  color: var(--heading-color);
+  font-weight: 700;
+  text-decoration: none;
+  grid-column: 1 / -1;
+  grid-row: 1;
+}
+:root[data-theme="bear"] #header nav {
+  grid-column: 1;
+  grid-row: 2;
+}
+:root[data-theme="bear"] #header nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-right: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+:root[data-theme="bear"] #theme-select-button {
+  grid-column: 2;
+  grid-row: 2;
+}
+:root[data-theme="bear"] #header nav li { margin: 0; }
+:root[data-theme="bear"] #header nav a { margin-right: 8px; color: var(--link-color); }
+:root[data-theme="bear"] .menu-toggle { display: none; }
+:root[data-theme="bear"] button { margin: 0; color: var(--text-color); cursor: pointer; }
+
+:root[data-theme="bear"] section {
+  margin: 0 0 1rem;
+  padding: 1rem;
+  border: 1px solid var(--secondary-text-color);
+  border-radius: 0.5rem;
+  background: var(--section-bg);
+}
+:root[data-theme="bear"] table { width: 100%; margin-bottom: 1rem; border-collapse: collapse; }
+:root[data-theme="bear"] th,
+:root[data-theme="bear"] td {
+  padding: 0.5rem;
+  border: 1px solid var(--secondary-text-color);
+  text-align: left;
+}
+:root[data-theme="bear"] th { border-bottom-width: 2px; }
+:root[data-theme="bear"] img { max-width: 100%; }
+:root[data-theme="bear"] mark { background: #ffeb3b; color: inherit; }
+:root[data-theme="bear"] hr { margin: 2.5rem 0; border: 0; border-top: 1px dashed var(--secondary-text-color); }
+
+:root[data-theme="bear"] code {
+  padding: 2px;
+  border-radius: 3px;
+  background: var(--code-background-color);
+  color: var(--code-color);
+  font-family: var(--code-font-family);
+}
+:root[data-theme="bear"] pre,
+:root[data-theme="bear"] .highlight,
+:root[data-theme="bear"] .code {
+  overflow-x: auto;
+  margin-block: 1em;
+  padding: 1px 15px;
+  border-radius: 3px;
+  background: var(--code-background-color);
+  color: var(--code-color);
+}
+:root[data-theme="bear"] pre code { padding: 0; background: transparent; }
+:root[data-theme="bear"] blockquote {
+  padding-left: 20px;
+  border-left: 1px solid #999;
+  color: var(--blockquote-color);
+  font-style: italic;
+}
+:root[data-theme="bear"] time { font-family: monospace; font-size: 15px; font-style: normal; }
+:root[data-theme="bear"] footer { flex-direction: column; padding: 25px 0; text-align: center; }
+:root[data-theme="bear"] #footer { width: 100%; max-width: var(--width); box-sizing: border-box; color: var(--text-color); }
+:root[data-theme="bear"] .title:hover { text-decoration: none; }
+:root[data-theme="bear"] .title h1 { font-size: 1.5em; }
+:root[data-theme="bear"] .title h1::before { content: "ᕕ( ᐛ )ᕗ"; }
+:root[data-theme="bear"] .inline { width: auto !important; }
+
+:root[data-theme="bear"] ul.blog-posts { padding: 0; list-style: none; }
+:root[data-theme="bear"] ul.blog-posts li { display: flex; }
+:root[data-theme="bear"] ul.blog-posts li span { flex: 0 0 130px; }
+:root[data-theme="bear"] ul.blog-posts li a:visited { color: var(--visited-color); }
+:root[data-theme="bear"] .upvote-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: inherit;
+  color: inherit;
+}
+:root[data-theme="bear"] .upvote-button.upvoted { color: salmon; }
+:root[data-theme="bear"] .upvote-count { margin-top: -3px; }
+
+:root[data-theme="bear"] * { scrollbar-color: var(--secondary-text-color) transparent; scrollbar-width: thin; }
+:root[data-theme="bear"] *::-webkit-scrollbar { width: 6px; height: 6px; }
+:root[data-theme="bear"] *::-webkit-scrollbar-track { background: transparent; }
+:root[data-theme="bear"] *::-webkit-scrollbar-thumb { border-radius: 10px; background: var(--secondary-text-color); }
+:root[data-theme="bear"] progress {
+  width: 100%;
+  height: 0.35rem;
+  overflow: hidden;
+  appearance: none;
+  border: 0;
+  border-radius: 999px;
+  background: var(--code-background-color);
+}
+:root[data-theme="bear"] progress::-webkit-progress-bar { border-radius: 999px; background: var(--code-background-color); }
+:root[data-theme="bear"] progress::-webkit-progress-value,
+:root[data-theme="bear"] progress::-moz-progress-bar { border-radius: 999px; background: var(--link-color); }
+
+/* Preserve the site's article and contents layout. */
+:root[data-theme="bear"] .post-layout {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-sizing: border-box;
+}
+:root[data-theme="bear"] .post-article,
+:root[data-theme="bear"] .article-content { min-width: 0; max-width: 100%; }
+:root[data-theme="bear"] .post-article { width: 100%; box-sizing: border-box; }
+:root[data-theme="bear"] .article-content { overflow-wrap: anywhere; }
+:root[data-theme="bear"] .article-content table { display: block; max-width: 100%; overflow-x: auto; }
+:root[data-theme="bear"] .post-toc {
+  order: -1;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 1rem 1.25rem;
+  border: 1px dashed var(--secondary-text-color);
+  background: var(--code-background-color);
+}
+:root[data-theme="bear"] .post-toc #TableOfContents ul { margin: 0; padding-left: 1.25rem; }
+:root[data-theme="bear"] .post-toc #TableOfContents li { margin: 0.25rem 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="bear"] *,
+  :root[data-theme="bear"] *::before,
+  :root[data-theme="bear"] *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:root[data-theme="bear"] #theme-select {
+  border: 2px inset var(--text-color);
+  border-radius: 0;
+  background-color: var(--background-color);
+  padding: 0.2rem 1.5rem 0.2rem 0.5rem;
+  font-family: var(--code-font-family);
+}
+
+:root[data-theme="bear"] #theme-select{
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 1002;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+:root[data-theme="bear"] .search {
+    display: none;
+}
+
+:root[data-theme="bear"] #other-license::after {
+  content: "「Bear」是 Herman Martinus 的專案，本色彩主題僅為致敬。";
+}

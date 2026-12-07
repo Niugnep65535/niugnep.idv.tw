@@ -121,7 +121,6 @@
     <div id="header">
       {{ partial "head.html" . }}
     </div>
-    {{ partial "search.html" (dict "menuID" "main" "page" .) }}
   </head>
   <body>
     {{ partial "marquee.html" . }}
@@ -130,6 +129,7 @@
         {{ partial "header.html" . }}
       </div>
     </header>
+    {{ partial "search.html" (dict "menuID" "main" "page" .) }}
     <main id="home-main">
       {{ block "main" . }}{{ end }}
     </main>
