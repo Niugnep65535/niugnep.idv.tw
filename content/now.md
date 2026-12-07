@@ -15,4 +15,5 @@ comments: false
 * [hosimi0420-nya.github.io](https://github.com/Niugnep65535/hosimi0420-nya.github.io)：給我媽造訂製部落格
 
 ## 發現的新奇玩意
-* [Rain98](https://store.steampowered.com/app/3498720/Rain98/)：早上玩的，晚上才緩過來，這什麼鬼沈浸感
+* [Rain98](https://store.steampowered.com/app/3498720/Rain98/)：早上玩的，晚上才緩過來，這什麼鬼沈浸感  
+  然後這個屑人馬上就在自己部落格放致敬主題了
