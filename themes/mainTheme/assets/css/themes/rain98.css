@@ -574,7 +574,7 @@
   margin-top: 0.75rem;
   padding: 0.5rem 1.2rem;
   border: 2px outset var(--r98-border-light);
-  border-radius: 0;
+  border-radius: 6px;
   background: var(--r98-panel);
   color: var(--r98-cyan);
   font-family: var(--code-font-family);
@@ -589,8 +589,12 @@
 :root[data-theme="rain98"] #guestbook-widget .gb-item {
   padding: 1rem;
   border: 1px solid var(--r98-border-light);
-  border-radius: 0;
+  border-radius: 8px;
   background: var(--r98-void);
+}
+
+:root[data-theme="rain98"] #guestbook-widget button {
+  border-radius: 6px;
 }
 
 /* ===== footer ===== */
