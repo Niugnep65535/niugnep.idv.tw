@@ -1877,3 +1877,7 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+:root[data-theme="slopped"] #other-license::after {
+  text: "「Slopped」是 AI 做的純 AI 味主題，bug 一堆，建議不要長期用";
+}
