@@ -23,7 +23,7 @@ tags: ["Linux"]
 
 具體解決辦法：
 1. 透過 Live CD 掛載並 `chroot` 進入原系統環境。
-2. 透過 `pacman` 手動重新安裝 `linux` 核心與 `linux-header`。
+2. 透過 `pacman` 手動重新安裝 `linux` 核心與 `linux-headers`。
 3. 手動更新 GRUB 設定檔。
 
 ```sh
@@ -31,7 +31,7 @@ tags: ["Linux"]
 mount /dev/nvme0n1p2 /mnt
 mount /dev/nvme0n1p1 /mnt/boot/efi
 arch-chroot /mnt
-pacman -S linux linux-header
+pacman -S linux linux-headers
 grub-mkconfig -o /boot/grub/grub.cfg
 exit
 reboot
