@@ -4,31 +4,31 @@
     transform: none;
 }
 
-.has-reveal .float-up:not(.is-visible) {
+:root[data-theme="catppuccin"] .has-reveal .float-up:not(.is-visible) {
     opacity: 0;
     transform: translateY(40px);
 }
 
-.has-reveal .float-down:not(.is-visible) {
+:root[data-theme="catppuccin"] .has-reveal .float-down:not(.is-visible) {
     opacity: 0;
     transform: translateY(-40px);
 }
 
-.has-reveal .float-up.is-visible {
+:root[data-theme="catppuccin"] .has-reveal .float-up.is-visible {
     animation: floatUp 0.5s ease-out both;
 }
 
-.has-reveal .float-down.is-visible {
+:root[data-theme="catppuccin"] .has-reveal .float-down.is-visible {
     animation: floatDown 0.5s ease-out both;
 }
 
-.fadein-right {
+:root[data-theme="catppuccin"] .fadein-right {
     opacity: 0;
     transform: translateX(60px);
     animation: fadeInRight 0.3s ease-out forwards;
 }
 
-.fadeout-right {
+:root[data-theme="catppuccin"] .fadeout-right {
     opacity: 1;
     transform: translateX(0);
     animation: fadeOutRight 0.7s ease-in forwards;
@@ -88,15 +88,15 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .has-reveal .float-up,
-    .has-reveal .float-down {
+    :root[data-theme="catppuccin"] .has-reveal .float-up,
+    :root[data-theme="catppuccin"] .has-reveal .float-down {
         opacity: 1;
         transform: none;
         animation: none;
     }
 }
 
-.rainbow {
+:root[data-theme="catppuccin"] .rainbow {
   background: linear-gradient(
     90deg,
     #8f00ff,

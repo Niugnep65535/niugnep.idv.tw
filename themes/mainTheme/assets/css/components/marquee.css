@@ -1,21 +1,26 @@
+/* Shared marquee styles used across every theme. */
 .seamless-marquee {
-    width: 100%;
-    overflow: hidden;
-    padding: 5px 0;
-    font-size: 0.95rem;
+  width: 100%;
+  overflow: hidden;
+  padding: 5px 0;
+  font-size: 0.95rem;
 }
+
 .marquee-track {
-    display: flex;
-    width: max-content;
-    animation: seamless-scroll var(--duration, 15s) linear infinite;
+  display: flex;
+  width: max-content;
+  animation: seamless-scroll var(--duration, 15s) linear infinite;
 }
+
 .seamless-marquee:hover .marquee-track {
-    animation-play-state: paused;
+  animation-play-state: paused;
 }
+
 .marquee-content {
-    display: flex;
+  display: flex;
 }
+
 @keyframes seamless-scroll {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
 }

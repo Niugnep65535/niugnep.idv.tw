@@ -1,54 +1,109 @@
 
 (() => {
-  const select = document.getElementById("theme-select");
+  const themeSelect = document.getElementById("theme-select");
+  const themeSelectButton = document.getElementById("theme-select-button");
   const root = document.documentElement;
-  const KEY = "niugnep-blog-theme";
+  const THEME_COOKIE = "page-theme";
+  const COLOR_COOKIE = "page-color";
+  const COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
   const media = window.matchMedia("(prefers-color-scheme: dark)");
 
-  function getSavedTheme() {
+  function getCookie(name) {
+    const prefix = `${name}=`;
+    const cookie = document.cookie
+      .split(";")
+      .map((entry) => entry.trim())
+      .find((entry) => entry.startsWith(prefix));
+
+    return cookie ? decodeURIComponent(cookie.slice(prefix.length)) : null;
+  }
+
+  function setCookie(name, value) {
+    const secure = location.protocol === "https:" ? "; Secure" : "";
+    document.cookie = `${name}=${encodeURIComponent(value)}; Path=/; Max-Age=${COOKIE_MAX_AGE}; SameSite=Lax${secure}`;
+  }
+
+  function restoreTheme() {
     try {
-      return localStorage.getItem(KEY) || "system";
-    } catch {
-      return "system";
+      const savedTheme = getCookie(THEME_COOKIE);
+      const savedColor = getCookie(COLOR_COOKIE);
+      const savedOption = Array.from(themeSelect.options).find(
+        (option) => option.dataset.theme === savedTheme && option.dataset.color === savedColor
+      );
+
+      if (savedOption) {
+        savedOption.selected = true;
+        return;
+      }
+    } catch {}
+
+    try {
+      const previousSelection = localStorage.getItem("niugnep-blog-theme-selection");
+      if (previousSelection) themeSelect.value = previousSelection;
+      if (themeSelect.selectedIndex < 0) themeSelect.selectedIndex = 0;
+    } catch {}
+  }
+
+  function syncSelectFromData() {
+    const { theme, color } = document.documentElement.dataset;
+
+    // 尋找 data-theme 和 data-color 都符合的 <option>
+    const matchedOption = Array.from(themeSelect.options).find(
+      (opt) => opt.dataset.theme === theme && opt.dataset.color === color
+    );
+
+    if (matchedOption) {
+      matchedOption.selected = true;
     }
   }
 
-  function applyTheme(preference) {
-    let theme = preference;
-
-    if (preference === "system") {
-      theme = media.matches ? "mocha" : "latte";
-    }
-
-    if (theme === "latte") {
-      root.removeAttribute("data-theme");
-    } else {
-      root.setAttribute("data-theme", theme);
-    }
-
-    if (select) select.value = preference;
-
-    console.log("[Theme]", preference, "=>", theme);
+  function syncThemeButtonEmoji() {
+    const emoji = themeSelect.selectedOptions[0]?.dataset.emoji;
+    if (emoji) themeSelectButton.textContent = emoji;
   }
 
-  const initialTheme = getSavedTheme();
-  applyTheme(initialTheme);
+  function applyTheme() {
+    const selectedOption = themeSelect.selectedOptions[0];
+    syncThemeButtonEmoji();
+    const theme = selectedOption.dataset.theme;
+    const colorPreference = selectedOption.dataset.color;
+    let color = colorPreference;
+    if (color == "motor") {
+      syncSelectFromData();
+      window.location.href = "https://lami.lemigame.com/zh-TW";
+      return;
+    }
 
-  if (select) {
-    select.addEventListener("change", () => {
-      const value = select.value;
+    if (colorPreference === "system") {
+      color = media.matches ? "dark" : "light";
+    }
 
+    root.setAttribute("data-theme", theme);
+    root.setAttribute("data-color", color);
+    setCookie(THEME_COOKIE, theme);
+    setCookie(COLOR_COOKIE, colorPreference);
+  }
+
+  restoreTheme();
+  applyTheme();
+
+  themeSelect.addEventListener("change", applyTheme);
+
+  themeSelectButton.addEventListener("click", () => {
+    if (typeof themeSelect.showPicker === "function") {
       try {
-        localStorage.setItem(KEY, value);
+        themeSelect.showPicker();
+        return;
       } catch {}
+    }
 
-      applyTheme(value);
-    });
-  }
+    themeSelect.focus();
+    themeSelect.click();
+  });
 
   media.addEventListener("change", () => {
-    if (getSavedTheme() === "system") {
-      applyTheme("system");
+    if (themeSelect.selectedOptions[0].dataset.color === "system") {
+      applyTheme();
     }
   });
 })();

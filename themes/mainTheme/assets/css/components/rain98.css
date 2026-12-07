@@ -1,0 +1,687 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=VT323&display=swap");
+
+/* 主題由 Gemini 製作，致敬遊戲《Rain98》（大概吧） */
+/* ===== vars: Rain98 / 1998 Shibuya Rainy Lo-Fi Theme ===== */
+:root[data-theme="rain98"] {
+  color-scheme: dark;
+
+  --code-font-family: "VT323", "Fira Code", "Consolas", "Monaco", monospace;
+  --font-family: "Noto Serif TC", "PMingLiU", "MingLiU", serif;
+
+  /* 1998 陰雨澀谷 × 湛藍幽光色票 */
+  --r98-void: #050811;
+  --r98-base: #09101f;
+  --r98-surface: #0f192e;
+  --r98-panel: #16233e;
+  --r98-border-light: #3b5687;
+  --r98-border-dark: #03050c;
+
+  --r98-cyan: #5eead4;       /* 潮濕螢光青 */
+  --r98-blue-glow: #38bdf8;  /* CRT 湛藍幽光 */
+  --r98-amber: #fbbf24;      /* 便利商店/老電視警告黃 */
+  --r98-crimson: #fb7185;    /* 滅世儀式/心理微恐紅 */
+  --r98-lavender: #a5b4fc;
+
+  --color-primary: var(--r98-blue-glow);
+  --background-color: var(--r98-base);
+  --chrome-bg: var(--r98-panel);
+  --chrome-fg: #e0f2fe;
+  --text-color: #cbd5e1;
+  --secondary-text-color: #6b84a8;
+  --section-bg: var(--r98-surface);
+
+  --red: var(--r98-crimson);
+  --green: var(--r98-cyan);
+  --yellow: var(--r98-amber);
+  --blue: var(--r98-blue-glow);
+  --purple: var(--r98-lavender);
+}
+
+/* ===== CRT 掃描線 + 螢幕暗角覆蓋層（保留你的 data-color="crt" 開關） ===== */
+:root[data-theme="rain98"][data-color="crt"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at center, transparent 60%, rgba(2, 4, 12, 0.65) 100%),
+    linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
+  background-size: 100% 100%, 100% 4px;
+}
+
+@keyframes r98-cursor-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* ===== base ===== */
+:root[data-theme="rain98"] body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0;
+  background-color: var(--background-color);
+  background-image:
+    linear-gradient(180deg, rgba(56, 189, 248, 0.04) 0%, transparent 45%),
+    radial-gradient(circle at 50% 0%, #132240 0%, var(--r98-void) 88%);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+}
+
+:root[data-theme="rain98"] main {
+  flex: 1;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 2rem 0;
+  padding: 0 1.25rem;
+}
+
+:root[data-theme="rain98"] a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.4);
+  transition: background-color 0.1s steps(2), color 0.1s steps(2);
+}
+
+:root[data-theme="rain98"] a:hover {
+  background-color: var(--color-primary);
+  color: var(--r98-void);
+  text-decoration: none;
+  text-shadow: none;
+}
+
+/* 標題加入極微弱的 CRT 紅藍磷光色差 */
+:root[data-theme="rain98"] h1,
+:root[data-theme="rain98"] h2,
+:root[data-theme="rain98"] h3 {
+  color: #f0f9ff;
+  text-shadow:
+    -1px 0 rgba(251, 113, 133, 0.35),
+    1px 0 rgba(56, 189, 248, 0.45),
+    0 0 10px rgba(56, 189, 248, 0.25);
+}
+
+:root[data-theme="rain98"] section {
+  margin-bottom: 1.25rem;
+  padding: 1.15rem;
+  border-style: outset;
+  border-width: 2px;
+  border-color: var(--r98-border-light) var(--r98-border-dark) var(--r98-border-dark) var(--r98-border-light);
+  border-radius: 0;
+  background-color: var(--section-bg);
+}
+
+:root[data-theme="rain98"] img {
+  max-width: 100%;
+  border-radius: 0;
+  border: 1px solid var(--r98-border-light);
+  filter: contrast(1.05) saturate(0.85);
+}
+
+:root[data-theme="rain98"] hr {
+  margin: 2.5rem 0;
+  border-bottom: 1px solid var(--secondary-text-color);;
+  text-align: center;
+}
+
+/* ===== header ===== */
+:root[data-theme="rain98"] header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--chrome-bg);
+  border-bottom: 2px solid var(--r98-border-light);
+}
+
+:root[data-theme="rain98"] #header {
+  display: flex;
+  width: 100%;
+  max-width: 125ch;
+  margin: 0;
+  font-family: var(--code-font-family);
+  font-size: 1.2rem;
+}
+
+:root[data-theme="rain98"] #logo {
+  z-index: 1001;
+  margin-right: auto;
+  padding: 0.75rem 1rem;
+  color: var(--r98-cyan);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+:root[data-theme="rain98"] #logo::before {
+  content: "▼ ";
+  color: var(--r98-crimson);
+  font-size: 0.9rem;
+}
+
+:root[data-theme="rain98"] #header nav {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+}
+
+:root[data-theme="rain98"] #header nav ul {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  list-style: none;
+}
+
+:root[data-theme="rain98"] #header nav li {
+  margin-left: 0.5rem;
+}
+
+:root[data-theme="rain98"] #header nav a {
+  color: var(--chrome-fg);
+  text-decoration: none;
+  padding: 0.15rem 0.5rem;
+  border: 1px solid transparent;
+}
+
+:root[data-theme="rain98"] #header nav a:hover {
+  background-color: var(--r98-void);
+  color: var(--r98-cyan);
+  border: 1px inset var(--r98-border-light);
+}
+
+:root[data-theme="rain98"] .menu-toggle {
+  display: none;
+  width: 2rem;
+  font-size: 1rem;
+}
+
+:root[data-theme="rain98"] .search {
+  margin-right: 1rem;
+  font-size: 1.5rem;
+}
+:root[data-theme="rain98"] #theme-select-button {margin-right: 1rem;}
+
+
+:root[data-theme="rain98"] button {
+  z-index: 1000;
+  border: none;
+  background: none;
+  color: var(--chrome-fg);
+  cursor: pointer;
+}
+
+@media (max-width: 975px) {
+  :root[data-theme="rain98"] .menu-toggle{
+    display: block;
+    margin-right: 2rem;
+  }
+
+  :root[data-theme="rain98"] #header nav{
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    inset: 0;
+    margin-right: auto;
+    background-color: var(--chrome-bg);
+    opacity: 0;
+    pointer-events: none;
+    
+  }
+
+  :root[data-theme="rain98"] #header nav.is-open{
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  :root[data-theme="rain98"] #header nav ul{
+    flex-direction: column;
+    gap: 1.75rem;
+    font-size: 1.25rem;
+  }
+
+  :root[data-theme="rain98"] #header nav li{
+    margin-right: auto;
+  }
+}
+
+/* ===== home banner & bento ===== */
+:root[data-theme="rain98"] #home-banner {
+  width: 100%;
+  height: 90svh;
+  /* 純 CSS 1998 澀谷雨夜湛藍幽光 + 細微斜雨紋理（不放寫實背景圖） */
+  background-color: var(--r98-void);
+  background-image:
+    repeating-linear-gradient(
+      105deg,
+      rgba(56, 189, 248, 0.035) 0px,
+      rgba(56, 189, 248, 0.035) 1px,
+      transparent 1px,
+      transparent 28px
+    ),
+    radial-gradient(ellipse at 25% 35%, rgba(56, 189, 248, 0.16) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 20%, rgba(94, 234, 212, 0.08) 0%, transparent 50%),
+    linear-gradient(
+      180deg,
+      rgba(5, 8, 17, 0.4) 0%,
+      rgba(9, 16, 31, 0.85) 70%,
+      var(--r98-base) 100%
+    );
+  display: flex;
+  flex-direction: column;
+  border-bottom: 2px solid var(--r98-border-light);
+}
+
+:root[data-theme="rain98"] #home-slogan {
+  margin: auto 0 0 5rem;
+}
+
+:root[data-theme="rain98"] #home-slogan h1 {
+  margin: 0;
+  font-size: 2.75rem;
+  letter-spacing: 0.08em;
+}
+
+:root[data-theme="rain98"] #home-greeting {
+  margin: 1rem 5rem 3rem 5rem;
+  font-size: 1.5rem;
+  font-family: var(--code-font-family);
+  color: var(--r98-cyan);
+}
+
+:root[data-theme="rain98"] #home-greeting::after {
+  content: " █";
+  color: var(--r98-blue-glow);
+  animation: r98-cursor-blink 1.1s infinite;
+}
+
+:root[data-theme="rain98"] #home-main {
+  flex: 1;
+  display: block;
+  width: 100%;
+}
+
+:root[data-theme="rain98"] #home-main h2, 
+:root[data-theme="rain98"] #home-main #victim {
+  text-align: center;
+  width: 100%;
+  display: block;
+}
+
+:root[data-theme="rain98"] #home-social-links {
+  font-size: 2rem;
+  text-align: center;
+}
+
+:root[data-theme="rain98"] .home-bento-grid {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+}
+
+/* Win98 經典視窗風格卡片 */
+:root[data-theme="rain98"] .home-bento-card,
+:root[data-theme="rain98"] .home-post-card,
+:root[data-theme="rain98"] .home-project-card,
+:root[data-theme="rain98"] .home-achievement-card {
+  background-color: var(--r98-surface);
+  border-style: outset;
+  border-width: 2px;
+  border-color: var(--r98-border-light) var(--r98-border-dark) var(--r98-border-dark) var(--r98-border-light);
+  border-radius: 0;
+  padding: 1.35rem;
+  color: var(--text-color);
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.65);
+  transition: transform 0.12s steps(2), border-color 0.12s steps(2);
+}
+
+:root[data-theme="rain98"] .home-bento-card:hover,
+:root[data-theme="rain98"] .home-post-card:hover,
+:root[data-theme="rain98"] .home-project-card:hover,
+:root[data-theme="rain98"] .home-achievement-card:hover {
+  transform: translate(-2px, -2px);
+  border-color: var(--r98-blue-glow) var(--r98-border-dark) var(--r98-border-dark) var(--r98-blue-glow);
+  box-shadow:
+    6px 6px 0px rgba(0, 0, 0, 0.75),
+    0 0 14px rgba(56, 189, 248, 0.15);
+}
+
+/* ===== skills ===== */
+:root[data-theme="rain98"] .home-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.65rem;
+}
+
+:root[data-theme="rain98"] .home-skill-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+  padding: 0.65rem;
+  background-color: var(--r98-void);
+  border: 2px inset var(--r98-border-light);
+  border-radius: 0;
+  color: var(--text-color);
+}
+
+:root[data-theme="rain98"] .home-skill-item:hover {
+  color: var(--r98-cyan);
+  border-color: var(--r98-cyan);
+  background-color: #0d1a33;
+}
+
+:root[data-theme="rain98"] .home-inline-icon,
+:root[data-theme="rain98"] .home-social-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+}
+
+:root[data-theme="rain98"] .home-skill-icon {
+  width: 100%;
+  height: 100%;
+}
+
+:root[data-theme="rain98"] .home-skill-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+:root[data-theme="rain98"] .home-skill-icon svg path,
+:root[data-theme="rain98"] .home-inline-icon svg path,
+:root[data-theme="rain98"] .home-social-icon svg path {
+  fill: currentColor;
+}
+
+/* ===== posts & projects ===== */
+:root[data-theme="rain98"] .home-posts-flex {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  margin: 1rem auto;
+  padding: 10px 4px 14px 4px;
+  max-width: 960px;
+}
+
+:root[data-theme="rain98"] .home-post-card {
+  flex: 0 0 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+:root[data-theme="rain98"] .home-post-card time {
+  font-family: var(--code-font-family);
+  font-size: 0.95rem;
+  color: var(--r98-amber);
+}
+
+:root[data-theme="rain98"] .home-project-grid,
+:root[data-theme="rain98"] .home-achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 2rem auto;
+  max-width: 960px;
+}
+
+:root[data-theme="rain98"] .home-project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+:root[data-theme="rain98"] .home-project-tags span {
+  font-family: var(--code-font-family);
+  font-size: 0.9rem;
+  padding: 0.1rem 0.5rem;
+  background-color: var(--r98-void);
+  color: var(--r98-cyan);
+  border: 1px solid var(--r98-border-light);
+  border-radius: 0;
+}
+
+/* ===== code & blockquote ===== */
+:root[data-theme="rain98"] pre,
+:root[data-theme="rain98"] code {
+  font-family: var(--code-font-family);
+  border-radius: 0;
+}
+
+:root[data-theme="rain98"] code {
+  background-color: var(--r98-void);
+  color: var(--r98-amber);
+  padding: 0.15rem 0.35rem;
+  border: 1px solid #233557;
+}
+
+:root[data-theme="rain98"] .code-block-wrapper {
+  margin: 1.5rem 0;
+  border: 2px outset var(--r98-border-light);
+  border-radius: 0;
+  background-color: var(--r98-void);
+}
+
+:root[data-theme="rain98"] .code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #132c57 0%, #244a85 100%);
+  padding: 0.3rem 0.75rem;
+  color: #ffffff;
+  font-family: var(--code-font-family);
+}
+
+:root[data-theme="rain98"] .copy-code-btn {
+  border: 2px outset var(--r98-border-light);
+  border-radius: 0;
+  background-color: var(--r98-panel);
+  padding: 0.1rem 0.55rem;
+  color: #ffffff;
+  font-family: var(--code-font-family);
+}
+
+:root[data-theme="rain98"] .copy-code-btn:active {
+  border-style: inset;
+}
+
+:root[data-theme="rain98"] blockquote {
+  margin: 1.5rem 0;
+  padding: 0.9rem 1.25rem;
+  border: 1px solid var(--r98-border-light);
+  border-left: 4px solid var(--r98-blue-glow);
+  border-radius: 0;
+  background-color: rgba(9, 16, 31, 0.88);
+}
+
+/* ===== search & guestbook ===== */
+:root[data-theme="rain98"] .search-box {
+  position: fixed;
+  z-index: 1003;
+  top: 100%;
+  left: 50%;
+  width: 90%;
+  max-width: 600px;
+  height: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px outset var(--r98-border-light);
+  border-radius: 0;
+  background-color: var(--r98-panel);
+  padding: 1rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.2s;
+}
+
+:root[data-theme="rain98"] .search-box.is-open {
+  top: 50%;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+:root[data-theme="rain98"] .search-modal {
+  position: fixed;
+  z-index: 1002;
+  inset: 0;
+  background-color: var(--r98-void);
+  opacity: 0;
+  pointer-events: none;
+}
+
+:root[data-theme="rain98"] .search-modal.is-open {
+  opacity: 0.85;
+  pointer-events: auto;
+}
+
+:root[data-theme="rain98"] #guestbook-widget {
+  width: 100%;
+  margin: 3rem 0 2rem;
+  padding: 1.25rem;
+  border: 2px outset var(--r98-border-light);
+  border-radius: 0;
+  background: var(--section-bg);
+  box-sizing: border-box;
+}
+
+:root[data-theme="rain98"] #guestbook-widget input,
+:root[data-theme="rain98"] #guestbook-widget textarea,
+:root[data-theme="rain98"] #search-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px inset var(--r98-border-light);
+  border-radius: 0;
+  background: var(--r98-void);
+  color: var(--r98-cyan);
+  font-family: var(--code-font-family);
+  padding: 0.6rem 0.75rem;
+}
+
+:root[data-theme="rain98"] #guestbook-widget #gb-submit {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1.2rem;
+  border: 2px outset var(--r98-border-light);
+  border-radius: 0;
+  background: var(--r98-panel);
+  color: var(--r98-cyan);
+  font-family: var(--code-font-family);
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+:root[data-theme="rain98"] #guestbook-widget #gb-submit:active {
+  border-style: inset;
+}
+
+:root[data-theme="rain98"] #guestbook-widget .gb-item {
+  padding: 1rem;
+  border: 1px solid var(--r98-border-light);
+  border-radius: 0;
+  background: var(--r98-void);
+}
+
+/* ===== footer ===== */
+:root[data-theme="rain98"] footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--chrome-bg);
+  border-top: 2px solid var(--r98-border-light);
+  padding: 1rem;
+  font-family: var(--code-font-family);
+}
+
+:root[data-theme="rain98"] #footer {
+  width: 100%;
+  max-width: 110ch;
+  box-sizing: border-box;
+  padding: 1.25rem;
+}
+
+:root[data-theme="rain98"] #theme-select {
+  border: 2px inset var(--r98-border-light);
+  border-radius: 0;
+  background-color: var(--r98-void);
+  color: var(--r98-cyan);
+  padding: 0.2rem 1.5rem 0.2rem 0.5rem;
+  font-family: var(--code-font-family);
+}
+
+:root[data-theme="rain98"] #theme-select-form{
+  margin-bottom: 0.5rem;
+}
+
+:root[data-theme="rain98"] #theme-select{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ===== mobile ===== */
+@media (max-width: 640px) {
+  :root[data-theme="rain98"] #home-slogan {
+    margin-left: 0;
+  }
+
+  :root[data-theme="rain98"] #home-banner h1 {
+    margin: 0 1.25rem;
+    font-size: 1.8rem;
+  }
+
+  :root[data-theme="rain98"] #home-greeting {
+    margin: 1rem 1.25rem 2rem;
+    font-size: 1.25rem;
+  }
+
+  :root[data-theme="rain98"] .home-bento-grid,
+  :root[data-theme="rain98"] .home-project-grid,
+  :root[data-theme="rain98"] .home-achievement-grid {
+    width: calc(100% - 2rem);
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :root[data-theme="rain98"] .home-bento-grid > .home-bento-card {
+    grid-column: 1 / -1 !important;
+  }
+}
+
+
+/* === archive === */
+:root[data-theme="rain98"] .post-tags{
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+:root[data-theme="rain98"] .archive-list {
+  margin: 0.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+:root[data-theme="rain98"] .post-tags li{
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+  background-color: var(--chrome-bg);
+  padding: 0.2rem 0.5rem;
+}
+
+:root[data-theme="rain98"] .archive-page {
+  max-width: 75ch;
+}
+:root[data-theme="rain98"] #other-license::after {
+  content: "《Rain98》是由 C#4R4CT3R 製作並發行的遊戲，本色彩主題僅為致敬。";
+}

@@ -3,15 +3,11 @@
 <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
 
 <noscript>
-  <style>
-    #guestbook-widget {
-      display: none !important;
-    }
-  </style>
+  JavaScript 未啟用時留言板無法使用。
 </noscript>
 <!-- 2. 留言板主體區塊 -->
-<div id="guestbook-widget" data-slug="">
-  <h3>留言板 <a onclick="toggle_giscus();" style="font-size: 1rem; cursor: pointer;">切換 Giscus</a></h3>
+<div id="guestbook-widget" data-slug="" hidden>
+  <h3>留言板 <a onclick="toggleGiscus();" style="font-size: 1rem; cursor: pointer;">切換 Giscus</a></h3>
   <div id="comments-main">
     <div class="gb-row">
       <input id="gb-nickname" placeholder="暱稱 *" maxlength="30" />
@@ -48,7 +44,8 @@
     const WORKER_URL = 'https://comments-be.niugnep87.workers.dev';
 
     const widget = document.getElementById('guestbook-widget');
-    const slug = widget.dataset.slug || window.location.pathname || 'home';
+    widget.hidden = false;
+    const slug = (widget.dataset.slug || window.location.pathname || 'home');
 
     const listEl = document.getElementById('gb-list');
     const submitBtn = document.getElementById('gb-submit');
@@ -214,7 +211,7 @@
       const nickname = document.getElementById('gb-nickname').value.trim();
       const email = document.getElementById('gb-email').value.trim();
       const website = document.getElementById('gb-website').value.trim();
-      const auth_token = document.getElementById('gb-auth').value.trim();
+      const authToken = document.getElementById('gb-auth').value.trim();
       const content = contentInput.value.trim();
 
       if (!nickname || !content) {
@@ -237,7 +234,7 @@
             content,
             slug,
             parent_id: currentParentId,
-            auth_token
+            auth_token: authToken
           }),
         });
 
@@ -286,8 +283,8 @@
   };
 
   function syncGiscusTheme() {
-    const currentTheme = document.documentElement.dataset.theme || 'latte';
-    const giscusTheme = giscusThemeMap[currentTheme] || 'catppuccin_latte';
+    const currentColor = document.documentElement.dataset.color || 'latte';
+    const giscusTheme = giscusThemeMap[currentColor] || 'catppuccin_latte';
     const iframe = document.querySelector('iframe.giscus-frame');
 
     if (!iframe) return;
@@ -299,12 +296,15 @@
 
   const themeObserver = new MutationObserver((mutations) => {
     for (const mutation of mutations) {
-      if (mutation.attributeName === 'data-theme') {
+      if (mutation.attributeName === 'data-color') {
         syncGiscusTheme();
       }
     }
   });
-  themeObserver.observe(document.documentElement, { attributes: true });
+  themeObserver.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['data-color']
+  });
 
   window.addEventListener('message', (event) => {
     if (event.origin !== 'https://giscus.app') return;
@@ -314,7 +314,7 @@
   });
 </script>
 <script>
-  function toggle_giscus() {
+  function toggleGiscus() {
     const commentsMainDiv = document.getElementById("comments-main");
     const giscusDiv = document.getElementById("giscus");
     commentsMainDiv.hidden = giscusDiv.hidden;
@@ -322,8 +322,8 @@
   }
 </script>
 <script>
-  let og_nickname = "";
-  let og_website = "";
+  let originalNickname = "";
+  let originalWebsite = "";
 
   const emailInput = document.getElementById("gb-email");
   const nicknameInput = document.getElementById("gb-nickname");
@@ -335,8 +335,8 @@
 
     if (isOwnerEmail) {
       if (!nicknameInput.disabled) {
-        og_nickname = nicknameInput.value;
-        og_website = websiteInput.value;
+        originalNickname = nicknameInput.value;
+        originalWebsite = websiteInput.value;
       }
       authInput.hidden = false;
       nicknameInput.disabled = true;
@@ -347,9 +347,9 @@
       authInput.hidden = true;
       authInput.value = "";
       nicknameInput.disabled = false;
-      nicknameInput.value = og_nickname;
+      nicknameInput.value = originalNickname;
       websiteInput.disabled = false;
-      websiteInput.value = og_website;
+      websiteInput.value = originalWebsite;
     }
   });
 </script>
