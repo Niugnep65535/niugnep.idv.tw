@@ -839,7 +839,8 @@
         linear-gradient(
             color-mix(in srgb, var(--base) 65%, transparent),
             color-mix(in srgb, var(--base) 100%, transparent)
-        );
+        ),
+        url("/img/lineage151.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
