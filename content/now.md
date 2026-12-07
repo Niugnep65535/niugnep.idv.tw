@@ -12,7 +12,7 @@ comments: false
 
 ## 近期製作 / 貢獻的專案
 * [comments-be](https://github.com/Niugnep65535/comments-be)：新版留言板的後端 worker
-* [hosimi0420-nya.github.io](https://github.com/Niugnep65535/hosimi0420-nya.github.io)：給我媽造訂製部落格
+* [hosimi0420-nya.github.io](https://github.com/Niugnep65535/hosimi0420-nya.github.io)：給我媽造客製化 PaperMod 部落格
 
 ## 發現的新奇玩意
 * [Rain98](https://store.steampowered.com/app/3498720/Rain98/)：早上玩的，晚上才緩過來，這什麼鬼沈浸感  
