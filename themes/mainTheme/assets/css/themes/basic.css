@@ -1,0 +1,299 @@
+/*
+ * Shared starter layer for future themes.
+ * Import this before a theme's own stylesheet. Keep colors, decoration,
+ * typography choices, and theme-specific behavior in the theme stylesheet.
+ *
+ * Expected tokens (all have fallbacks below):
+ * --background-color, --text-color, --color-primary,
+ * --secondary-text-color, --chrome-bg, --chrome-fg, --section-bg,
+ * --font-family, --code-font-family
+ */
+
+:root[data-theme="basic"] body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0;
+  background-color: var(--background-color, #fff);
+  color: var(--text-color, #222);
+  font-family: var(--font-family, sans-serif);
+  line-height: 1.6;
+}
+
+:root[data-theme="basic"] main {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 2rem 0;
+  padding: 0 1.25rem;
+}
+
+:root[data-theme="basic"] a {
+  color: var(--color-primary, #2563eb);
+}
+
+:root[data-theme="basic"] a:focus-visible,
+:root[data-theme="basic"] button:focus-visible,
+:root[data-theme="basic"] input:focus-visible,
+:root[data-theme="basic"] textarea:focus-visible,
+:root[data-theme="basic"] select:focus-visible {
+  outline: 2px solid var(--color-primary, #2563eb);
+  outline-offset: 3px;
+}
+
+:root[data-theme="basic"] h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+:root[data-theme="basic"] section {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--secondary-text-color, #888);
+  border-radius: 0.5rem;
+  background: var(--section-bg, transparent);
+}
+
+:root[data-theme="basic"] table {
+  width: 100%;
+  margin-bottom: 1rem;
+  border-collapse: collapse;
+}
+
+:root[data-theme="basic"] th,
+:root[data-theme="basic"] td {
+  padding: 0.5rem;
+  border: 1px solid var(--secondary-text-color, #888);
+  text-align: left;
+}
+
+:root[data-theme="basic"] th {
+  border-bottom-width: 2px;
+}
+
+:root[data-theme="basic"] img {
+  max-width: 100%;
+}
+
+:root[data-theme="basic"] mark {
+  background: var(--yellow, #ffeb3b);
+  color: inherit;
+}
+
+:root[data-theme="basic"] hr {
+  margin: 2.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--secondary-text-color, #888);
+}
+
+/* Firefox and Chromium/WebKit scrollbars */
+:root[data-theme="basic"] * {
+  scrollbar-color: var(--secondary-text-color, #888) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-theme="basic"] *::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+:root[data-theme="basic"] *::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+:root[data-theme="basic"] *::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: var(--chrome-bg, #ccc);
+}
+
+:root[data-theme="basic"] *::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary-text-color, #888);
+}
+
+:root[data-theme="basic"] progress {
+  width: 100%;
+  height: 0.35rem;
+  overflow: hidden;
+  appearance: none;
+  border: 0;
+  border-radius: 999px;
+  background: var(--background-color, #fff);
+}
+
+:root[data-theme="basic"] progress::-webkit-progress-bar {
+  border-radius: 999px;
+  background: var(--background-color, #fff);
+}
+
+:root[data-theme="basic"] progress::-webkit-progress-value,
+:root[data-theme="basic"] progress::-moz-progress-bar {
+  border-radius: 999px;
+  background: var(--color-primary, #2563eb);
+}
+
+/* Shared header and footer structure; themes supply their visual treatment. */
+:root[data-theme="basic"] header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--chrome-bg, transparent);
+}
+
+:root[data-theme="basic"] #header {
+  display: flex;
+  width: 100%;
+  max-width: 125ch;
+  align-items: center;
+}
+
+:root[data-theme="basic"] #logo {
+  z-index: 1001;
+  margin-right: auto;
+  padding: 0.75rem 1rem;
+  color: var(--chrome-fg, var(--text-color, currentColor));
+  font-weight: 700;
+  text-decoration: none;
+}
+
+:root[data-theme="basic"] #header nav {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+}
+
+:root[data-theme="basic"] #header nav ul {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:root[data-theme="basic"] #header nav li {
+  margin-left: 0.5rem;
+}
+
+:root[data-theme="basic"] #header nav a {
+  color: var(--chrome-fg, var(--text-color, currentColor));
+}
+
+:root[data-theme="basic"] .menu-toggle {
+  display: none;
+}
+
+:root[data-theme="basic"] button {
+  color: var(--chrome-fg, var(--text-color, currentColor));
+  cursor: pointer;
+}
+
+:root[data-theme="basic"] footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--chrome-bg, transparent);
+}
+
+:root[data-theme="basic"] #footer {
+  width: 100%;
+  max-width: 110ch;
+  box-sizing: border-box;
+  padding: 1.25rem;
+}
+
+/* Article and table-of-contents layout */
+:root[data-theme="basic"] .post-layout {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-sizing: border-box;
+}
+
+:root[data-theme="basic"] .post-article,
+:root[data-theme="basic"] .article-content {
+  min-width: 0;
+  max-width: 100%;
+}
+
+:root[data-theme="basic"] .post-article {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+:root[data-theme="basic"] .article-content {
+  overflow-wrap: anywhere;
+}
+
+:root[data-theme="basic"] .article-content table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+:root[data-theme="basic"] .post-toc {
+  order: -1;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--secondary-text-color, #888);
+  border-radius: 0.5rem;
+  background: var(--section-bg, transparent);
+}
+
+:root[data-theme="basic"] .post-toc #TableOfContents ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+:root[data-theme="basic"] .post-toc #TableOfContents li {
+  margin: 0.25rem 0;
+}
+
+@media (min-width: 1100px) {
+  :root[data-theme="basic"] .post-layout:has(> .post-toc) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    align-items: start;
+    gap: 2.5rem;
+  }
+
+  :root[data-theme="basic"] .post-toc {
+    position: sticky;
+    top: 2rem;
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;
+    order: 0;
+  }
+}
+
+@media (max-width: 770px) {
+  :root[data-theme="basic"] .menu-toggle {
+    display: block;
+  }
+
+  :root[data-theme="basic"] #header nav {
+    position: fixed;
+    z-index: 999;
+    inset: 0;
+    align-items: flex-start;
+    background: var(--chrome-bg, #fff);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  :root[data-theme="basic"] #header nav.is-open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  :root[data-theme="basic"] #header nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin: 4rem 1.5rem;
+  }
+}

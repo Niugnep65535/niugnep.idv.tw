@@ -1,33 +1,32 @@
-@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=VT323&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
 
-/* 主題由 Gemini 製作，致敬遊戲《Rain98》（大概吧） */
-/* ===== vars: Rain98 / 1998 Shibuya Rainy Lo-Fi Theme ===== */
+/* ===== Rain98：世紀末東京的雨夜與室內微光 ===== */
 :root[data-theme="rain98"] {
   color-scheme: dark;
 
-  --code-font-family: "VT323", "Fira Code", "Consolas", "Monaco", monospace;
-  --font-family: "Noto Serif TC", "PMingLiU", "MingLiU", serif;
+  --code-font-family: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+  --font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
 
-  /* 1998 陰雨澀谷 × 湛藍幽光色票 */
-  --r98-void: #050811;
-  --r98-base: #09101f;
-  --r98-surface: #0f192e;
-  --r98-panel: #16233e;
-  --r98-border-light: #3b5687;
-  --r98-border-dark: #03050c;
+  /* 雨幕中的藍灰東京、昏暗公寓，以及遠處稀薄的暖色燈光 */
+  --r98-void: #080d18;
+  --r98-base: #101827;
+  --r98-surface: #172337;
+  --r98-panel: #1d2a3d;
+  --r98-border-light: #35445a;
+  --r98-border-dark: #0b111c;
 
-  --r98-cyan: #5eead4;       /* 潮濕螢光青 */
-  --r98-blue-glow: #38bdf8;  /* CRT 湛藍幽光 */
-  --r98-amber: #fbbf24;      /* 便利商店/老電視警告黃 */
-  --r98-crimson: #fb7185;    /* 滅世儀式/心理微恐紅 */
-  --r98-lavender: #a5b4fc;
+  --r98-cyan: #a8c1d5;
+  --r98-blue-glow: #91b6d2;
+  --r98-amber: #c9a77d;
+  --r98-crimson: #bd858c;
+  --r98-lavender: #a9a9c4;
 
   --color-primary: var(--r98-blue-glow);
   --background-color: var(--r98-base);
   --chrome-bg: var(--r98-panel);
-  --chrome-fg: #e0f2fe;
-  --text-color: #cbd5e1;
-  --secondary-text-color: #6b84a8;
+  --chrome-fg: #d8e0e9;
+  --text-color: #c4ccd7;
+  --secondary-text-color: #8997aa;
   --section-bg: var(--r98-surface);
 
   --red: var(--r98-crimson);
@@ -35,19 +34,6 @@
   --yellow: var(--r98-amber);
   --blue: var(--r98-blue-glow);
   --purple: var(--r98-lavender);
-}
-
-/* ===== CRT 掃描線 + 螢幕暗角覆蓋層（保留你的 data-color="crt" 開關） ===== */
-:root[data-theme="rain98"][data-color="crt"] body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at center, transparent 60%, rgba(2, 4, 12, 0.65) 100%),
-    linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
-  background-size: 100% 100%, 100% 4px;
 }
 
 @keyframes r98-cursor-blink {
@@ -63,12 +49,12 @@
   margin: 0;
   background-color: var(--background-color);
   background-image:
-    linear-gradient(180deg, rgba(56, 189, 248, 0.04) 0%, transparent 45%),
-    radial-gradient(circle at 50% 0%, #132240 0%, var(--r98-void) 88%);
+    radial-gradient(ellipse at 50% -12%, rgba(83, 117, 153, 0.2) 0%, transparent 58%),
+    linear-gradient(160deg, #111b2a 0%, var(--r98-void) 78%);
   color: var(--text-color);
   font-family: var(--font-family);
   line-height: 1.7;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.015em;
 }
 
 :root[data-theme="rain98"] main {
@@ -84,50 +70,70 @@
 :root[data-theme="rain98"] a {
   color: var(--color-primary);
   text-decoration: underline;
-  text-underline-offset: 3px;
-  text-shadow: 0 0 8px rgba(56, 189, 248, 0.4);
-  transition: background-color 0.1s steps(2), color 0.1s steps(2);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
 }
 
 :root[data-theme="rain98"] a:hover {
-  background-color: var(--color-primary);
-  color: var(--r98-void);
-  text-decoration: none;
-  text-shadow: none;
+  color: #d5e8f4;
+  text-shadow: 0 0 14px rgba(145, 182, 210, 0.35);
 }
 
-/* 標題加入極微弱的 CRT 紅藍磷光色差 */
+/* 標題保留柔和冷光，不使用故障色差 */
 :root[data-theme="rain98"] h1,
 :root[data-theme="rain98"] h2,
 :root[data-theme="rain98"] h3 {
-  color: #f0f9ff;
-  text-shadow:
-    -1px 0 rgba(251, 113, 133, 0.35),
-    1px 0 rgba(56, 189, 248, 0.45),
-    0 0 10px rgba(56, 189, 248, 0.25);
+  color: #e0e6ee;
+  text-shadow: 0 2px 18px rgba(118, 157, 190, 0.18);
 }
 
 :root[data-theme="rain98"] section {
   margin-bottom: 1.25rem;
   padding: 1.15rem;
-  border-style: outset;
-  border-width: 2px;
-  border-color: var(--r98-border-light) var(--r98-border-dark) var(--r98-border-dark) var(--r98-border-light);
-  border-radius: 0;
-  background-color: var(--section-bg);
+  border: 1px solid rgba(139, 164, 190, 0.16);
+  border-radius: 8px;
+  background: linear-gradient(145deg, rgba(29, 42, 61, 0.84), rgba(18, 28, 43, 0.9));
 }
 
 :root[data-theme="rain98"] img {
   max-width: 100%;
-  border-radius: 0;
-  border: 1px solid var(--r98-border-light);
-  filter: contrast(1.05) saturate(0.85);
+  border-radius: 5px;
+  border: 1px solid rgba(139, 164, 190, 0.2);
+  filter: saturate(0.78) contrast(0.98);
 }
 
 :root[data-theme="rain98"] hr {
   margin: 2.5rem 0;
   border-bottom: 1px solid var(--secondary-text-color);;
   text-align: center;
+}
+
+:root[data-theme="rain98"] * {
+  scrollbar-color: var(--r98-blue-glow) rgba(8, 13, 24, 0.35);
+  scrollbar-width: thin;
+}
+
+:root[data-theme="rain98"] *::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+:root[data-theme="rain98"] *::-webkit-scrollbar-track {
+  border-radius: 8px;
+  background: rgba(8, 13, 24, 0.35);
+}
+
+:root[data-theme="rain98"] *::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: #526b83;
+  background-clip: padding-box;
+}
+
+:root[data-theme="rain98"] *::-webkit-scrollbar-thumb:hover {
+  background: var(--r98-blue-glow);
+  background-clip: padding-box;
 }
 
 /* ===== header ===== */
@@ -214,7 +220,7 @@
   cursor: pointer;
 }
 
-@media (max-width: 975px) {
+@media (max-width: 985px) {
   :root[data-theme="rain98"] .menu-toggle{
     display: block;
     margin-right: 2rem;
@@ -749,4 +755,143 @@
     overflow-y: auto;
     order: 0;
   }
+}
+
+/* ===== Rain98 visual language: soft focus, rain-dark blues, quiet warm lights ===== */
+:root[data-theme="rain98"] #header,
+:root[data-theme="rain98"] footer {
+  font-family: var(--font-family);
+}
+
+:root[data-theme="rain98"] header,
+:root[data-theme="rain98"] footer {
+  background: rgba(13, 21, 34, 0.88);
+  border-color: rgba(139, 164, 190, 0.16);
+  backdrop-filter: blur(12px);
+}
+
+:root[data-theme="rain98"] #logo,
+:root[data-theme="rain98"] #header nav a:hover {
+  color: var(--r98-cyan);
+}
+
+:root[data-theme="rain98"] #logo::before {
+  content: "☔ ";
+  color: var(--r98-blue-glow);
+}
+
+:root[data-theme="rain98"] #header nav a,
+:root[data-theme="rain98"] button {
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+:root[data-theme="rain98"] #header nav a:hover,
+:root[data-theme="rain98"] button:hover {
+  background: rgba(145, 182, 210, 0.1);
+  border-color: transparent;
+  color: #e1edf6;
+}
+
+:root[data-theme="rain98"] #home-banner {
+  position: relative;
+  overflow: hidden;
+  background-color: #0a111e;
+  background-image:
+    repeating-linear-gradient(102deg, transparent 0 54px, rgba(160, 190, 215, 0.035) 55px, transparent 56px 94px),
+    radial-gradient(ellipse at 72% 34%, rgba(104, 140, 174, 0.2), transparent 48%),
+    radial-gradient(ellipse at 14% 82%, rgba(132, 100, 82, 0.12), transparent 35%),
+    linear-gradient(180deg, #111b2a 0%, #0b1220 72%, var(--r98-base) 100%);
+  border-bottom: 1px solid rgba(139, 164, 190, 0.18);
+}
+
+:root[data-theme="rain98"] #home-slogan h1 {
+  font-weight: 500;
+  letter-spacing: 0.035em;
+}
+
+:root[data-theme="rain98"] #home-greeting {
+  color: #b1c0d0;
+  font-family: var(--font-family);
+}
+
+:root[data-theme="rain98"] #home-greeting::after {
+  content: "";
+  animation: none;
+}
+
+:root[data-theme="rain98"] .home-bento-card,
+:root[data-theme="rain98"] .home-post-card,
+:root[data-theme="rain98"] .home-project-card,
+:root[data-theme="rain98"] .home-achievement-card,
+:root[data-theme="rain98"] section,
+:root[data-theme="rain98"] .post-toc,
+:root[data-theme="rain98"] #guestbook-widget {
+  border: 1px solid rgba(139, 164, 190, 0.16);
+  border-radius: 8px;
+  background: linear-gradient(145deg, rgba(29, 42, 61, 0.88), rgba(17, 27, 42, 0.94));
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.18);
+}
+
+:root[data-theme="rain98"] .home-bento-card:hover,
+:root[data-theme="rain98"] .home-post-card:hover,
+:root[data-theme="rain98"] .home-project-card:hover,
+:root[data-theme="rain98"] .home-achievement-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(145, 182, 210, 0.38);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.28), 0 0 24px rgba(91, 130, 166, 0.08);
+}
+
+:root[data-theme="rain98"] .home-skill-item,
+:root[data-theme="rain98"] .home-project-tags span,
+:root[data-theme="rain98"] .post-tags li {
+  border: 1px solid rgba(139, 164, 190, 0.18);
+  border-radius: 5px;
+  background: rgba(8, 13, 24, 0.45);
+  color: #b8c8d8;
+}
+
+:root[data-theme="rain98"] .home-post-card time {
+  color: var(--r98-amber);
+}
+
+:root[data-theme="rain98"] code {
+  color: #d3b48f;
+  border: 1px solid rgba(139, 164, 190, 0.13);
+  border-radius: 4px;
+  background: rgba(7, 12, 21, 0.6);
+}
+
+:root[data-theme="rain98"] .code-block-wrapper,
+:root[data-theme="rain98"] .copy-code-btn,
+:root[data-theme="rain98"] #guestbook-widget input,
+:root[data-theme="rain98"] #guestbook-widget textarea,
+:root[data-theme="rain98"] #search-input,
+:root[data-theme="rain98"] #theme-select {
+  border: 1px solid rgba(139, 164, 190, 0.22);
+  border-radius: 5px;
+  background: #0b1220;
+}
+
+:root[data-theme="rain98"] .code-header {
+  background: linear-gradient(90deg, #1a293d, #24364b);
+  color: #dce5ee;
+}
+
+:root[data-theme="rain98"] blockquote {
+  border: 0;
+  border-left: 2px solid var(--r98-blue-glow);
+  border-radius: 0 6px 6px 0;
+  background: rgba(116, 148, 177, 0.08);
+}
+
+:root[data-theme="rain98"] .post-toc summary {
+  color: #dce5ee;
+}
+
+:root[data-theme="rain98"] .post-toc #TableOfContents a {
+  text-shadow: none;
+}
+
+:root[data-theme="rain98"] .search-modal.is-open {
+  background: rgba(4, 8, 15, 0.78);
 }

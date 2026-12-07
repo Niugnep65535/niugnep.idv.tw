@@ -182,6 +182,7 @@
 
 :root[data-theme="simple"] *::-webkit-scrollbar{
   width: 6px;
+  height: 6px;
 }
 
 :root[data-theme="simple"] *::-webkit-scrollbar-track{

@@ -143,6 +143,7 @@
 
 :root[data-theme="contrest"] *::-webkit-scrollbar{
   width: 6px;
+  height: 6px;
 }
 
 :root[data-theme="contrest"] *::-webkit-scrollbar-track{

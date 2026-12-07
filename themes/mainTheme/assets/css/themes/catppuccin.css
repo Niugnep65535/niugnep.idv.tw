@@ -278,6 +278,7 @@
 
 :root[data-theme="catppuccin"] *::-webkit-scrollbar{
   width: 6px;
+  height: 6px;
 }
 
 :root[data-theme="catppuccin"] *::-webkit-scrollbar-track{

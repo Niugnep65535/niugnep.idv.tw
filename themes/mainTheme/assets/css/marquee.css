@@ -4,6 +4,7 @@
   overflow: hidden;
   padding: 5px 0;
   font-size: 0.95rem;
+  z-index: 1145
 }
 
 .marquee-track {
