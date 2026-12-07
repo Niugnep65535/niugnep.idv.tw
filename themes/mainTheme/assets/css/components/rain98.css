@@ -685,3 +685,7 @@
 :root[data-theme="rain98"] #other-license::after {
   content: "《Rain98》是由 C#4R4CT3R 製作並發行的遊戲，本色彩主題僅為致敬。";
 }
+
+:root[data-theme="rain98"] #flow-content {
+  max-width: 75ch;
+}
