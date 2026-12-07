@@ -422,7 +422,15 @@
 }
 
 @media (max-width: 970px) {
+  /* A filtered header becomes the containing block for its fixed nav. */
+  :root[data-theme="slopped"] header {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
   :root[data-theme="slopped"] .menu-toggle {
+    position: relative;
+    z-index: 1000;
     display: block;
     flex: 0 0 auto;
     margin: 0;
@@ -433,6 +441,9 @@
     z-index: 999;
     display: flex;
     inset: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
     align-items: center;
     justify-content: center;
     margin: 0;
