@@ -41,7 +41,7 @@
         </nav>
       {{ end }}
 
-      {{ if and (eq .Section "blog") (ne .Params.comments false) }}
+      {{ if and (or (eq .Section "blog") (eq .Section "checkpoint")) (ne .Params.comments false) }}
         {{ partial "comments.html" . }}
       {{ end }}
     </article>

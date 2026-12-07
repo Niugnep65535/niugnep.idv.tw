@@ -1,6 +1,6 @@
 ---
 title: 存檔點：2026 Dec. Week 1
-date: 2026-11-08
+date: 2026-12-06
 ---
 `vim 2026dec1.md`
 
