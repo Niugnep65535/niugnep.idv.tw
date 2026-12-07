@@ -1,4 +1,5 @@
-@import "components/catppuccin.css";
-@import "components/simple.css";
-@import "components/marquee.css";
-@import "components/rain98.css";
+@import "themes/catppuccin.css";
+@import "themes/simple.css";
+@import "themes/rain98.css";
+@import "themes/contrest.css";
+@import "marquee.css";
