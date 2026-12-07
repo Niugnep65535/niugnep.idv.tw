@@ -5,3 +5,27 @@
 @import "themes/contrest.css";
 @import "themes/slopped.css";
 @import "marquee.css";
+
+.rendered-blockquote {
+    margin: 1.5rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid currentColor;
+    border-radius: 0.25rem;
+    background: color-mix(in srgb, currentColor 6%, transparent);
+}
+
+.rendered-blockquote > :first-child { margin-top: 0; }
+.rendered-blockquote > :last-child { margin-bottom: 0; }
+
+.alert-icon {
+    display: inline-flex;
+    width: 1em;
+    height: 1em;
+    margin-right: 0.35em;
+    vertical-align: -0.15em;
+}
+
+.alert-icon svg {
+    width: 100%;
+    height: 100%;
+}

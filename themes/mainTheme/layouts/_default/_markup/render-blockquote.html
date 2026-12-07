@@ -1,6 +1,19 @@
 {{ if eq .Type "alert" }}
-  <blockquote class="alert alert-{{ .AlertType }}">
+  <blockquote class="rendered-blockquote alert alert-{{ .AlertType }}">
     <p class="alert-title">
+      <span class="alert-icon" aria-hidden="true">
+        {{- if eq .AlertType "important" -}}
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H7l-4 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+        {{- else if eq .AlertType "caution" -}}
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.86 2h8.28L22 7.86v8.28L16.14 22H7.86L2 16.14V7.86L7.86 2z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+        {{- else if eq .AlertType "warning" -}}
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        {{- else if eq .AlertType "tip" -}}
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14a6 6 0 1 0-6.18 0c.56.36.93.94 1.03 1.6L10 17h4l.06-1.4c.1-.66.47-1.24 1.03-1.6z"/></svg>
+        {{- else -}}
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        {{- end -}}
+      </span>
       {{- with .AlertTitle -}}
         {{ . }}
       {{- else -}}
@@ -10,7 +23,7 @@
     {{ .Text }}
   </blockquote>
 {{ else }}
-  <blockquote>
+  <blockquote class="rendered-blockquote">
     {{ .Text }}
   </blockquote>
 {{ end }}
