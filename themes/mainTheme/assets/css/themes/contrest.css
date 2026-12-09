@@ -928,13 +928,6 @@
     background-color: var(--surface0);
 }
 
-/* 手機版：3 欄 */
-@media (max-width: 480px) {
-    :root[data-theme="contrest"] .home-skills-grid{
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-
 :root[data-theme="contrest"] #home-social-links{
     font-size: 2rem;
     text-align: center;
@@ -1257,14 +1250,6 @@
     :root[data-theme="contrest"] .home-bento-card img{
         max-width: 100%;
         height: auto;
-    }
-
-    :root[data-theme="contrest"] #home-skills{
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    :root[data-theme="contrest"] .home-skills-grid{
-        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     :root[data-theme="contrest"] .home-music-preview{

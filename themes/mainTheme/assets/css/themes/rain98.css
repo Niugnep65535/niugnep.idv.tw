@@ -68,16 +68,64 @@
 }
 
 :root[data-theme="rain98"] a {
+  position: relative;
+  display: inline-block;
   color: var(--color-primary);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
-  transition: color 0.2s ease, text-shadow 0.2s ease;
+  text-decoration: none;
+}
+
+:root[data-theme="rain98"] a::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+:root[data-theme="rain98"] a:hover::after,
+:root[data-theme="rain98"] a:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
 }
 
 :root[data-theme="rain98"] a:hover {
   color: #d5e8f4;
   text-shadow: 0 0 14px rgba(145, 182, 210, 0.35);
+}
+
+/* ===== heading anchors ===== */
+:root[data-theme="rain98"] h2,
+:root[data-theme="rain98"] h3,
+:root[data-theme="rain98"] h4 {
+  scroll-margin-top: 80px;
+}
+
+:root[data-theme="rain98"] .heading-anchor {
+  margin-left: 8px;
+  color: var(--secondary-text-color);
+  opacity: 0;
+  transition: opacity 0.2s ease, color 0.2s ease;
+  font-weight: normal;
+}
+
+:root[data-theme="rain98"] .heading-anchor::after {
+  content: none;
+}
+
+:root[data-theme="rain98"] h2:hover .heading-anchor,
+:root[data-theme="rain98"] h3:hover .heading-anchor,
+:root[data-theme="rain98"] h4:hover .heading-anchor,
+:root[data-theme="rain98"] .heading-anchor:focus-visible {
+  opacity: 1;
+}
+
+:root[data-theme="rain98"] .heading-anchor:hover {
+  color: var(--color-primary);
 }
 
 /* 標題保留柔和冷光，不使用故障色差 */

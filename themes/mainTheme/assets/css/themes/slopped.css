@@ -1214,12 +1214,6 @@
   box-shadow: 0 0 20px rgba(56, 189, 248, 0.4), 0 0 10px rgba(168, 85, 247, 0.3);
 }
 
-@media (max-width: 480px) {
-  :root[data-theme="slopped"] .home-skills-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
 :root[data-theme="slopped"] #home-social-links {
   font-size: 2rem;
   text-align: center;
@@ -1540,14 +1534,6 @@
   :root[data-theme="slopped"] .home-bento-card img {
     max-width: 100%;
     height: auto;
-  }
-
-  :root[data-theme="slopped"] #home-skills {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  :root[data-theme="slopped"] .home-skills-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   :root[data-theme="slopped"] .home-music-preview {

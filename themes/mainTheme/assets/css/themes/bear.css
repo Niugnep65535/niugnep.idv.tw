@@ -64,6 +64,90 @@
 
 :root[data-theme="bear"] #home-main { max-width: none; }
 
+/* Simple Bear-style homepage grid and cards. */
+:root[data-theme="bear"] .home-bento-grid,
+:root[data-theme="bear"] .home-project-grid,
+:root[data-theme="bear"] .home-achievement-grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem auto;
+}
+
+:root[data-theme="bear"] .home-bento-card,
+:root[data-theme="bear"] .home-project-card,
+:root[data-theme="bear"] .home-achievement-card {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--secondary-text-color);
+  border-radius: 0.5rem;
+  background: var(--background-color);
+}
+
+:root[data-theme="bear"] .home-bento-card > h3:first-child {
+  margin-top: 0;
+}
+
+:root[data-theme="bear"] .home-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+:root[data-theme="bear"] .home-skill-item {
+  display: flex;
+  aspect-ratio: 1;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 0.5rem;
+  border: 1px solid var(--secondary-text-color);
+  border-radius: 0.35rem;
+  color: var(--text-color);
+}
+
+:root[data-theme="bear"] .home-skill-icon,
+:root[data-theme="bear"] .home-skill-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+:root[data-theme="bear"] .home-skill-item:hover {
+  border-color: var(--link-color);
+  color: var(--link-color);
+}
+
+:root[data-theme="bear"] .home-project-grid,
+:root[data-theme="bear"] .home-achievement-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+:root[data-theme="bear"] .home-posts-flex {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+:root[data-theme="bear"] .home-post-card {
+  color: var(--text-color);
+}
+
+@media (max-width: 600px) {
+  :root[data-theme="bear"] .home-bento-grid,
+  :root[data-theme="bear"] .home-project-grid,
+  :root[data-theme="bear"] .home-achievement-grid,
+  :root[data-theme="bear"] .home-posts-flex {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :root[data-theme="bear"] .home-bento-grid > .home-bento-card {
+    grid-column: 1 / -1 !important;
+  }
+}
+
 :root[data-theme="bear"] h1,
 :root[data-theme="bear"] h2,
 :root[data-theme="bear"] h3,
