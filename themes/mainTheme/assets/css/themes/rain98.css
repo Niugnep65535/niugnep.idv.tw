@@ -211,12 +211,6 @@
   text-decoration: none;
 }
 
-:root[data-theme="rain98"] #logo::before {
-  content: "▼ ";
-  color: var(--r98-crimson);
-  font-size: 0.9rem;
-}
-
 :root[data-theme="rain98"] #header nav {
   display: flex;
   align-items: center;
@@ -837,11 +831,6 @@
 :root[data-theme="rain98"] #logo,
 :root[data-theme="rain98"] #header nav a:hover {
   color: var(--r98-cyan);
-}
-
-:root[data-theme="rain98"] #logo::before {
-  content: "☔ ";
-  color: var(--r98-blue-glow);
 }
 
 :root[data-theme="rain98"] #header nav a,
