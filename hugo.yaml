@@ -26,6 +26,10 @@ menu:
       url: /archives
       weight: 2
 
+    - name: "筆記"
+      url: /note
+      weight: 2
+
     - name: "部落捲"
       url: /blogroll
       weight: 3
