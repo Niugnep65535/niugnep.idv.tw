@@ -14,20 +14,19 @@ comments: false
 
 ### 🖥️ 電腦（x86）
 
-- **GIGABYTE G5 GE**：目前的主力機，很好用，但是貼牌機的 Linux 韌體拉完了
-- **Acer Aspire K50-10**：目前的外出裝置，除非效能不夠用
-- **B360M Gaming HD**：我爸給我的電腦，作為伺服器使用
-- **Acer TravelMate 3020**：上古神機，非常少用
+- **GIGABYTE G5 GE**：之後一段時間內能用的筆電就剩它了，很好用，但是貼牌機的 Linux 韌體拉完了
+- **Acer Aspire K50-10**：弄一弄我會給我媽
+- **B360M Gaming HD**：暫時沒在用
 
 ### 📱 手機（AArch64）
 
-- **Pixel 7 Pro**：目前主力機，在我[上一台手機壞掉之後](/blog/phone-broken.html)，我爸給我的
-- **Galaxy A33 5G**：發現換手機對考試沒幫助後，吃灰中
+- **Pixel 7 Pro**：目前主力機，在我[上一台手機壞掉之後](/blog/phone-broken.html)我爸給我的
+- **Galaxy A33 5G**：發現換手機對考試沒幫助後吃灰中
 - **iPhone 11**：灰塵山
 
 ### 📲 平板電腦（AArch64）
 
-- **Galaxy Tab S9 FE**：頂替外出機，以後應該會買 ARM 筆電替代
+- **Galaxy Tab S9 FE**：頂替外出機，以後應該會買筆電替代
 
 ### 🎮 遊戲機
 
@@ -41,13 +40,11 @@ comments: false
 
 ### 🐧 作業系統
 
-- [Arch Linux](https://archlinux.org)：習慣難擋，話說[我也要變嗎](https://blog.giveanornot.com/help/#%e4%b8%89%e5%a5%b3%e8%a3%9d%e5%af%a6%e8%b8%90%e8%80%85femboy)
-- [Debian GNU/Linux](https://www.debian.org/)：我外出機都多久沒用了
+- [Arch Linux](https://archlinux.org)：感覺除了 Arch 用什麼發行版都不對勁，難道這就是[羈絆](https://s.niugnep.idv.tw/bsky/3n4aicmdiac2u/)嗎......話說[我也要變嗎](https://blog.giveanornot.com/help/#%e4%b8%89%e5%a5%b3%e8%a3%9d%e5%af%a6%e8%b8%90%e8%80%85femboy)
 
 ### 🪟 桌面環境／視窗管理員
 
-- [KDE Plasma](https://kde.org/plasma-desktop/)：肯定是好用的
-- [GNOME](https://www.gnome.org/)：觸控板優化最好的桌面環境，同時也是風格最現代的桌面環境之一；外掛容易爆炸，但是 Debian 的穩定性與其抵銷了
+- [KDE Plasma](https://kde.org/plasma-desktop/)：功能最多，也是我最習慣的桌面環境（btw 這還是 [Vedal 御用](https://www.reddit.com/r/NeuroSama/comments/1uvqvxz/why_did_tutel_switch_to_linux/)）
 
 ### 🌏 瀏覽器
 
@@ -152,7 +149,7 @@ comments: false
 
 ### 🛡️ 作業系統
 
-- [GrapheneOS](https://grapheneos.org/)：安全性高到假設使用者是間諜的韌體
+- [LineageOS](https://lineageos.org)：要不是 crDroid 搞出 boot loop...
 
 ### 🏪 軟體商店
 
@@ -161,17 +158,15 @@ comments: false
 
 ### 💬 通訊類
 
-- [LINE](https://www.line.me/tw/)：我只是在一堆史裡面，被迫挑了身邊人難分難捨的史
+- [LINE](https://www.line.me/tw/)：我只是在一堆史裡面*被迫*挑了身邊人難分難捨的史
 - [Discord](https://discord.com/)：依然很有商業味道，但好用多了
 - [Signal](https://signal.org/)：我媽終於肯嘗試了
 
 ### 🌐 網路與網際網路相關
 
-- [Fennec F-Droid](https://f-droid.org/zh_Hant/packages/org.mozilla.fennec_fdroid/)：可以同步但是移除 Mozilla 追蹤的 Firefox
-- [NewPipe](https://newpipe.net/)：看 YouTube 就沒這麼爽過！
-- [PipePipe](https://github.com/InfinityLoop1308/PipePipe)：長出 BiliBili 跟 NicoNico 支援的 NewPipe
+- [Firefox](https://firefox.com)：你說啥就是啥吧
+- [PipePipe](https://github.com/InfinityLoop1308/PipePipe)：長出 BiliBili 跟 NicoNico 支援，以及 SponsorBlock 的 NewPipe
 - [ArchiveTune](https://github.com/rukamori/ArchiveTune)：YouTube Music 的超漂亮前端，被 OpenTune 抄了之後[撅](https://github.com/github/dmca/blob/master/2026/08/2026-08-25-archivetune.md)[死](https://github.com/Arturo254/OpenTune)對方的那個 <!-- 給沒看過倉庫的冒險勇者：OpenTune 被 DMCA 申訴成功，逃到了 Codeberg，不太老實呢 -->
-- [DAVx⁵](https://www.davx5.com/)：行事曆跟聯絡人的同步工具
 
 ### 🀄 輸入法
 
@@ -185,8 +180,4 @@ comments: false
 - [VLC](https://www.videolan.org/vlc/)：看影片很棒，聽音樂很怪
 - [Secure Camera](https://github.com/GrapheneOS/Camera)：GrapheneOS 唯一好看又好用的軟體
 - [Xed-Editor](https://github.com/Xed-Editor/Xed-Editor)：與 Linux Mint 的 Xed 淵源未知，好用就對了
-- [GMS 服務](https://discuss.grapheneos.org/d/3718-sandboxed-google-play-store-use-guide)：閹割版（連結是討論串）
-- [Fossify 音樂播放器](https://github.com/FossifyOrg/Music-Player)：好看好用的音樂播放器
-- [Fossify 繪圖](https://github.com/FossifyOrg/Paint)：這不是應該在平板用嗎？
-- [Fossify 行事曆](https://github.com/FossifyOrg/Calendar)：支援 CalDAV 的行事曆工具
-- [ReFra](https://github.com/IacobIonut01/ReFra)：有 Google 相簿那味的相簿軟體。正式版有編輯 bug，[6.0 alpha 2](https://github.com/IacobIonut01/ReFra/releases/tag/6.0.0-60002-nightly) 的離線版實測好用
+- [ReFra](https://github.com/IacobIonut01/ReFra)：有 Google 相簿那味的相簿軟體，幾乎每個版本都有不同的 bug，好用但是難用
