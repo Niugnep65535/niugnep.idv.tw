@@ -1725,3 +1725,7 @@
 :root[data-theme="catppuccin"] #other-license::after {
   content: "「Catppuccin」主題基於 MIT License。";
 }
+
+article {
+  margin: 0 auto;
+}
