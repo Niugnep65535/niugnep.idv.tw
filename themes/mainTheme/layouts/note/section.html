@@ -1,25 +1,28 @@
+{{/* 外層：遍歷所有子目錄 (Sections) */}}
 {{ define "main" }}
-<article id="flow-content">
-  <h1 class="float-up">{{ .Title }}</h1>
+<article class="archive-page">
+  <h1>{{ .Title }}</h1>
   {{ .Content }}
-  {{ range first 10 .RegularPages.ByDate.Reverse }}
-    <section class="float-up">
-      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+  <div id="archive-links">
+    {{ range .Sections }}
+      <a class="archive-link" href="#{{ .RelPermalink }}">{{ .Title }}</a>
+    {{ end }}
+  </div>
+
+  {{/* 取得所有一般文章，並依年份分組 */}}
+  {{ range .Sections }}
+  <h2 id="{{ .Title }}">{{ .Title }} <small>({{ len .RegularPages }})</small></h2>
+  
+  <ul class="archive-list">
+    {{ range .RegularPages }}
+    <li>
       <time datetime="{{ .Date.Format "2006-01-02" }}">
         {{ .Date.Format "2006-01-02" }}
       </time>
-      
-      {{- with .GetTerms "tags" -}}
-      <ul class="post-tags">
-        {{- range . -}}
-          <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
-        {{- end -}}
-      </ul>
-      {{- end -}}
-      <hr>
-      {{ .Content }}
-    </section>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </li>
+    {{ end }}
+  </ul>
   {{ end }}
-  <a href="/archives" class="more-link" style="display: block; text-align: right;">文章存檔</a>
 </article>
 {{ end }}
