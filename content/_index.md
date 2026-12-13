@@ -27,9 +27,19 @@
 * [部落捲](/blogroll)：我推薦的站點都在這
 * [愛用](/use)：我常用的工具都在這
 * [現狀](/now)：看看我最近在幹嘛
+* [筆記](/note)：可以作為長期參考的筆記項目
 * [存檔點](/checkpoint)：一週一次，紀錄發生了什麼
+* [歷年](/archives/)：所有文章 / archives 頁面
+* [收件匣](https://s.niugnep.idv.tw/)：社群媒體同步頁面
 * RSS：非常好用的訂閱工具，你應該要去用（[所有內容](/index.xml) / [僅部落格文章](/blog/index.xml) / [僅存檔點](/checkpoint/index.xml)）
 * [Email](mailto:penguin@niugnep.idv.tw)（`penguin@niugnep.idv.tw`）：可能是連繫我少數的方式了
-* 其它平台：[Bluesky](https://bsky.app/profile/niugnep.idv.tw) / [YouTube](https://www.youtube.com/@StupidestJack) / [X](https://x.com/niugnep87) / [GitHub](https://github.com/Niugnep65535) / [Codeberg](https://codeberg.org/niugnep87)
+* 其它平台：
+  * [Bluesky](https://bsky.app/profile/niugnep.idv.tw)
+  * [YouTube](https://www.youtube.com/@StupidestJack)
+  * [X (Twitter)](https://x.com/niugnep87)
+  * [GitHub](https://github.com/Niugnep65535)
+  * [Codeberg](https://codeberg.org/niugnep87)
 
-就這樣 :)
+> [!TIP] 私心推薦（自願型廣告）
+> 如果你想開始寫部落格，而且沒有圖片需求，我推薦從 [BearBlog](https://bearblog.dev/) 開始；  
+> 如果你希望有很多自定義的功能，或者你不害怕終端機，可以試試 [Hugo](https://gohugo.io)，並且在[這裡](https://themes.gohugo.io/)挑主題
