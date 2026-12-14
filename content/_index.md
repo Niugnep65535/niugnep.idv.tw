@@ -6,8 +6,11 @@
 
 你好，我是 Niugnep！歡迎來到我的小窩。
 
+> [!NOTE] 你搬家沒完了是吧
+> 本站即將遷移至 Stack－－你沒聽錯，我都換幾次了還要遷移
+
 <!-- csr -> 自製ssg -> papermod -> glassmod 
--> stack -> hextra -> hextra catppuccin -> theme1 -> theme1 home -->
+-> stack -> hextra -> hextra catppuccin -> theme1 -> theme1 home ...> stack -->
 這是我小窩的第 9.5 個版本，因為懶得弄所以就沿用了 Wiwi 的主頁面格式。以下是本站點一些頁面：
 <h2><a href="/blog">文章</a></h2>
 
