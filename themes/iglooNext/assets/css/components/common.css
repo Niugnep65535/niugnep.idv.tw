@@ -131,7 +131,7 @@ table {
     width: 100%;
     border-collapse: separate;
     border-spacing: 0;
-    overflow: hidden;
+    overflow-x: auto;
 
     color: var(--text-color);
     background: var(--main-bg-color);
