@@ -1,5 +1,7 @@
 ---
 title: Free as in Freedom —— Niugnep 的 2026 回顧
+image: Screenshot_20261204_181506.png
+description: 一年又過去了，我成長了多少？
 date: 2026-12-25
 tags: ["個人隨筆", "年度回顧"]
 draft: true

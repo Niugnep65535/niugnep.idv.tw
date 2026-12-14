@@ -1,5 +1,7 @@
 ---
 title: wiwi.love
+image: img.png
+description: 對我這窮學生是真的很難想像這玩意還能囤積，因為我沒辦法租太多（沒理由跟老爸解釋啊）。
 date: 2026-11-23
 tags: ["網站", "網路文化"]
 ---

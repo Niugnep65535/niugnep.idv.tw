@@ -1,5 +1,7 @@
 ---
 title: 56屆技能競賽決賽第一天
+image: isnt-it-c-ck.jpg
+description: 挑戰！ㄐㄅ魂
 date: 2026-07-31
 tags: ["技能競賽", "校園生活"]
 draft: false

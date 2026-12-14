@@ -1,5 +1,7 @@
 ---
 title: 56屆技能競賽決賽第三天
+image: 
+description: 挑戰完了嘿嘿嘿嘿
 date: 2026-08-02
 tags: ["技能競賽", "校園生活"]
 draft: false

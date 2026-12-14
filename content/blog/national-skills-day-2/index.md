@@ -1,5 +1,6 @@
 ---
 title: 56屆技能競賽決賽第二天
+description: 挑戰！ㄐㄅ魂
 date: 2026-08-01T17:00:00+08:00
 tags: ["技能競賽", "校園生活"]
 draft: false

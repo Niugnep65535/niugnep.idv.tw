@@ -1,0 +1,23 @@
+{{ define "main" }}
+    {{- $paginator := partial "helper/paginator.html" . -}}
+    <div class="article-page">
+        <article class="main-article">
+            <section class="article-content">
+                {{ .Content }}
+            </section>
+        </article>
+    </div>
+
+    <section class="article-list">
+        {{ range $index, $element := $paginator.Pages }}
+            {{ partial "article-list/default" . }}
+        {{ end }}
+    </section>
+
+    {{- partial "pagination.html" . -}}
+    {{- partial "footer/footer" . -}}
+{{ end }}
+
+{{ define "right-sidebar" }}
+    {{ partial "sidebar/right.html" (dict "Context" . "Scope" "homepage") }}
+{{ end }}

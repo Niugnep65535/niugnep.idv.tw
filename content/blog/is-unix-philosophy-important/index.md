@@ -1,5 +1,6 @@
 ---
 title: Unix哲學，真的重要嗎？
+description: 我不覺得——至少沒有重要到要當聖經讀。
 date: 2026-09-24
 tags: ["Linux", "自由軟體"]
 ---

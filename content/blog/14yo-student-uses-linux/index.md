@@ -1,5 +1,7 @@
 ---
 title: 連國中生都用 Linux
+image: fastfetch_261105.png
+description: 讓我自誇一下不過份吧？
 date: 2026-11-02
 tags: ["Linux"]
 draft: false

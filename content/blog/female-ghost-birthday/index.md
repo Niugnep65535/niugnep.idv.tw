@@ -1,5 +1,7 @@
 ---
 title: 女鬼的生日
+image: femghost-birthday.png
+description: 不知道大家有沒有看過那種連環信。就是那種「不傳會詛咒，傳了會好運」的怪東西。
 date: 2026-07-30
 tags: ["網路文化", "個人隨筆"]
 draft: false

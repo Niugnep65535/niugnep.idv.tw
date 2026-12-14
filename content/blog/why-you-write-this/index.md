@@ -1,5 +1,7 @@
 ---
 title: 寫這個幹嘛 feat. BlogBlogParty 11
+image: analytics-20261105.png
+description: 蛤，你問我寫部落格幹嘛？
 date: 2026-11-05
 tags: ["部落格", "網路文化", "BlogBlog 同樂會"]
 ---

@@ -1,5 +1,7 @@
 ---
 title: 完了，政府開始做更爛的事情了
+image: 如果你有看到這篇文章的URL「GFW台灣版」，就知道我對這政策有多反對了。
+description: 
 date: 2026-06-28
 tags: ["網路文化"]
 draft: false

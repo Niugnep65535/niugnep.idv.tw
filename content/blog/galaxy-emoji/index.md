@@ -1,5 +1,7 @@
 ---
 title: 沒見過這麼醜的Emojis!
+image: bullst-emoji.jpg
+description: 用三星的都知道，三星造了自己的Emoji字體。我最受不了三星的就是這點。
 date: 2026-06-25
 tags: ["科技"]
 draft: false
@@ -18,3 +20,7 @@ draft: false
  > 如果你看到的不是方塊，意味著你大概率是盤子：
  
 我最喜歡的是Noto系列字體，非常完美。  
+
+> [!NOTE] 2026/12/14 更新
+> 想不到吧，Google 也墮落了，整出來一坨 Noto 3D，還把它合併到 AOSP...  
+> 這就是為什麼我要離開緊追上游的 GrapheneOS。

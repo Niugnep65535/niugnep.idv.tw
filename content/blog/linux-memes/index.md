@@ -1,5 +1,7 @@
 ---
 title: 自製的Linux梗圖分享
+image: ./chroot-overdose.png
+description: 接下來這些可能會有點離譜，大家坐穩了！
 date: 2026-05-24
 tags: ["Linux", "網路文化"]
 draft: false

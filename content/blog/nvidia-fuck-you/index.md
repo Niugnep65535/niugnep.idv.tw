@@ -1,5 +1,7 @@
 ---
 title: NVIDIA, fuck you!
+image: 
+description: 我不會再買綠廠顯卡了。
 date: 2026-08-02
 tags: ["Linux"]
 draft: false

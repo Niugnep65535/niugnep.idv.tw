@@ -1,5 +1,6 @@
 ---
 title: 我放棄自架 Gitea 了
+description: Gitea Runner 斷掉、網頁出問題（1013）、更新壓力...全都會出現在你開始自架之後。
 date: 2026-11-17
 tags: ["自架服務", "網站"]
 ---

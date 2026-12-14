@@ -1,5 +1,7 @@
 ---
 title: 小喵是預言家
+image: image.png
+description: 我不相信這是巧合！
 date: 2026-11-29
 tags: ["科技", "網路文化"]
 ---

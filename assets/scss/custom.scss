@@ -1,0 +1,10 @@
+/* 這個原本是拿來用 class="nf nf-md-sth" 的，
+   但是可以把它的 font family 找出來 */
+@use 'comments';
+@font-face{font-family:'NerdFontsSymbols Nerd Font';src:url("https://www.nerdfonts.com/assets/fonts/Symbols-2048-em Nerd Font Complete.woff2") format("woff2");font-weight:normal;font-style:normal}
+.alert-icon,
+.comment-verified-badge {
+  font-family: "NerdFontsSymbols Nerd Font", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}

@@ -1,5 +1,7 @@
 ---
 title: 當我發現 PipeWire 能讓 Linux 電腦當音響
+image: Screenshot_20261121_232847.png
+description: 安裝 PipeWire 的 Linux 電腦居然可以直接透過藍芽取得手機音訊並播放！？
 date: 2026-11-21
 tags: ["Linux"]
 ---

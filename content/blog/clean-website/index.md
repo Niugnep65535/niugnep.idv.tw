@@ -1,5 +1,7 @@
 ---
 title: 我的網站很乾淨
+image: no-ads.png
+description: 是的，我說我的網站很乾淨。那麼要怎麼證明呢？
 date: 2026-07-11
 tags: ["網站", "隱私"]
 draft: false

@@ -1,5 +1,6 @@
 ---
 title: 晚上不睡覺 feat. BlogBlogParty 09
+description: 這文章的簡介是在十一點半寫的w
 date: 2026-09-22
 tags: ["校園生活", "生活", "BlogBlog 同樂會"]
 ---

@@ -1,0 +1,113 @@
+# config/_default/menus.toml
+
+[[main]]
+    identifier = "blog"
+    name = "文章"
+    url = "/blog"
+    weight = 1
+    [main.params]
+        icon = "article"
+
+[[main]]
+    identifier = "archives"
+    name = "封存文章"
+    url = "/archives"
+    weight = 2
+    [main.params]
+        icon = "archives"
+
+[[main]]
+    identifier = "note"
+    name = "筆記"
+    url = "/note"
+    weight = 3
+    [main.params]
+        icon = "notebook"
+
+[[main]]
+    identifier = "blogroll"
+    name = "部落捲"
+    url = "/blogroll"
+    weight = 4
+    [main.params]
+        icon = "link"
+
+[[main]]
+    identifier = "about"
+    name = "關於"
+    url = "/about"
+    weight = 5
+    [main.params]
+        icon = "user"
+
+[[main]]
+    identifier = "use"
+    name = "用的"
+    url = "/use"
+    weight = 6
+    [main.params]
+        icon = "device-laptop"
+
+[[main]]
+    identifier = "now"
+    name = "近況"
+    url = "/now"
+    weight = 7
+    [main.params]
+        icon = "hourglass"
+
+[[main]]
+    identifier = "checkpoint"
+    name = "存檔點"
+    url = "/checkpoint"
+    weight = 8
+    [main.params]
+        icon = "device-floppy"
+
+[[main]]
+    identifier = "guestbook"
+    name = "留言板"
+    url = "/guestbook"
+    weight = 9
+    [main.params]
+        icon = "messages"
+
+[[social]]
+    identifier = "github"
+    name       = "GitHub"
+    url        = "https://github.com/Niugnep65535"
+
+    [social.params]
+        icon = "brand-github"
+
+[[social]]
+    identifier = "x"
+    name       = "X"
+    url        = "https://x.com/niugnep87"
+
+    [social.params]
+        icon = "brand-x"
+
+[[social]]
+    identifier = "bluesky"
+    name       = "Bluesky"
+    url        = "https://bsky.app/profile/niugnep.idv.tw"
+
+    [social.params]
+        icon = "brand-bluesky"
+
+[[social]]
+    identifier = "inbox"
+    name       = "收件匣"
+    url        = "https://s.niugnep.idv.tw"
+
+    [social.params]
+        icon = "inbox"
+
+[[social]]
+    identifier = "youtube"
+    name       = "YouTube"
+    url        = "https://www.youtube.com/@StupidestJack"
+
+    [social.params]
+        icon = "brand-youtube"

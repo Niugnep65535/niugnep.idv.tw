@@ -1,5 +1,6 @@
 ---
 title: 又又又重構
+description: 上次剛推薦Codeberg，就被背刺了。
 date: 2026-08-26
 tags: ["部落格", "網站"]
 draft: false

@@ -1,5 +1,6 @@
 ---
 title: 技術宅（第三回）
+description: 然後我又變成了 half-degoogle。
 date: 2026-11-25T12:00:00Z
 tags: ["Android", "科技"]
 ---

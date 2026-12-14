@@ -1,5 +1,7 @@
 ---
 title: 我終於滾掛了
+image: Screenshot_20261207_213251.png
+description: 這話聽起來像是精神狀態不正常的人說的，但我是真的第一次把核心滾炸了。
 date: 2026-12-07
 tags: ["Linux"]
 ---

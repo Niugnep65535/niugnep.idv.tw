@@ -1,0 +1,76 @@
+# Pages placed under these sections will be shown on homepage and archive page.
+mainSections = ["blog"]
+# Output page's full content in RSS.
+rssFullContent = true
+favicon        = "img/favicon.png"
+
+# Accepted values: "default", "lastmod"
+# default = see https://gohugo.io/quick-reference/glossary/#default-sort-order
+# lastmod = sort by last modified date, in descending order
+SortBy              = "default"
+
+[footer]
+    since      = 2026
+    customText = ""
+
+[dateFormat]
+    published   = ":date_full"
+    lastUpdated = ":date_full"
+
+[sidebar]
+    emoji    = "🐧"
+    subtitle = "自稱準全端，但其實後端非常爛"
+    avatar   = "img/avatar.png"
+
+[article]
+    headingAnchor = false
+    math          = false
+    readingTime   = true
+
+    [article.license]
+        enabled = true
+        default = "基於 CC BY-SA 4.0 授權"
+
+    [article.alertIcon]
+        note      = "󰋽"
+        tip       = "󰛩"
+        important = "󰨄"
+        warning   = ""
+        caution   = "󰳦"
+
+[widgets]
+    homepage = [
+        { type = "archives", params = { limit = 5 } },
+        { type = "tag-cloud", params = { limit = 10 } },
+        { type = "search" },
+    ]
+    page = [{ type = "toc" }]
+
+[opengraph.twitter]
+    site = ""
+    card = "summary_large_image"
+
+[colorScheme]
+    toggle  = true
+    default = "auto"
+
+## Comments
+[comments]
+    enabled  = true
+    provider = "custom"
+#    [comments.giscus]
+#        repo             = "Niugnep65535/blog-comments"
+#        repoID           = "R_kgDORI815g"
+#        category         = "Announcements"
+#        categoryID       = "DIC_kwDORI815s4C82_p"
+#        mapping          = "pathname"
+#        lightTheme       = "light"
+#        darkTheme        = "dark_dimmed"
+#        reactionsEnabled = 1
+#        emitMetadata     = 0
+#        inputPosition    = "top"
+#        lang             = "zh-TW"
+#        strict           = 0
+#        loading          = "lazy"
+    # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
+    # Copy the configurations you need from there and paste it here.

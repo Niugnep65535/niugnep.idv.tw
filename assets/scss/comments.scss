@@ -1,0 +1,300 @@
+/* ==========================================================================
+   自訂留言板（Cloudflare Workers + Giscus）樣式 - 適配 Hugo Stack 主題
+   ========================================================================== */
+
+#comments-block {
+    background: var(--card-background);
+    border-radius: var(--card-border-radius);
+    box-shadow: var(--shadow-l1);
+    padding: var(--card-padding);
+    margin-top: var(--section-separation, 2rem);
+    color: var(--card-text-color-main);
+    font-family: var(--base-font-family);
+
+    [hidden] {
+        display: none !important;
+    }
+
+    > h3 {
+        margin: 0 0 1.25rem;
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--card-text-color-main);
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    /* 表單區域（桌面版三欄並排，手機版單欄） */
+    #comments-form {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.75rem;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 0.65rem 0.9rem;
+            border: 1px solid var(--card-separator-color);
+            border-radius: calc(var(--card-border-radius) * 0.7);
+            background: var(--body-background);
+            color: var(--card-text-color-main);
+            font-family: inherit;
+            font-size: 1.4rem;
+            line-height: 1.5;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+            &::placeholder {
+                color: var(--card-text-color-tertiary);
+            }
+
+            &:focus {
+                outline: none;
+                border-color: var(--accent-color);
+                box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-color) 20%, transparent);
+            }
+
+            &:disabled {
+                opacity: 0.65;
+                cursor: not-allowed;
+            }
+        }
+
+        /* 站長密碼框、回覆提示列、留言輸入框皆橫跨整列 */
+        #comments-password,
+        #comments-replying,
+        #comments-content {
+            grid-column: 1 / -1;
+        }
+
+        #comments-content {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        /* 正在回覆提示條 */
+        #comments-replying {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.5rem 0.9rem;
+            border-radius: calc(var(--card-border-radius) * 0.7);
+            background: var(--card-background-selected);
+            border-left: 3px solid var(--accent-color);
+            font-size: 1.35rem;
+            color: var(--card-text-color-secondary);
+
+            #comments-replying-cancel {
+                padding: 0.25rem 0.65rem;
+                border: 1px solid var(--card-separator-color);
+                border-radius: 6px;
+                background: var(--card-background);
+                color: var(--card-text-color-secondary);
+                font-size: 1.25rem;
+                cursor: pointer;
+                transition: all 0.2s ease;
+
+                &:hover {
+                    color: var(--card-text-color-main);
+                    border-color: var(--accent-color);
+                }
+            }
+        }
+    }
+
+    /* 送出按鈕 */
+    #comments-submit {
+        margin-top: 0.85rem;
+        padding: 0.6rem 1.4rem;
+        border: none;
+        border-radius: calc(var(--card-border-radius) * 0.7);
+        background: var(--accent-color);
+        color: var(--accent-color-text);
+        font-family: inherit;
+        font-size: 1.45rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.2s ease, transform 0.1s ease;
+
+        &:hover:not(:disabled) {
+            background: var(--accent-color-darker);
+        }
+
+        &:active:not(:disabled) {
+            transform: translateY(1px);
+        }
+
+        &:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+        }
+    }
+
+    /* 修改留言提示文字 */
+    .hints {
+        margin: 0.75rem 0 1.5rem;
+        font-size: 1.25rem;
+        line-height: 1.6;
+        color: var(--card-text-color-tertiary);
+    }
+
+    /* 留言列表區塊 */
+    #comments-list {
+        border-top: 1px solid var(--card-separator-color);
+        padding-top: 1.25rem;
+        font-size: 1.45rem;
+        color: var(--card-text-color-secondary);
+
+        .comment-blocks {
+            padding: 1.1rem 0;
+            border-bottom: 1px solid var(--card-separator-color);
+
+            &:last-child {
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+        }
+
+        /* 單則留言標頭（暱稱 + 時間 + 回覆按鈕） */
+        .comment-headers {
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 0.65rem;
+            margin-bottom: 0.5rem;
+
+            > a:first-child {
+                font-weight: 700;
+                font-size: 1.5rem;
+                color: var(--accent-color);
+                text-decoration: none;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+
+                /* 未填網站時的純文字外觀 */
+                &[href=""],
+                &:not([href]) {
+                    color: var(--card-text-color-main);
+                    pointer-events: none;
+                }
+            }
+
+            > time {
+                font-size: 1.25rem;
+                color: var(--card-text-color-tertiary);
+            }
+
+            .comment-reply-btn {
+                margin-left: auto;
+                font-size: 1.25rem;
+                color: var(--card-text-color-tertiary);
+                cursor: pointer;
+                user-select: none;
+                transition: color 0.2s ease;
+
+                &:hover {
+                    color: var(--accent-color);
+                }
+            }
+        }
+
+        /* Markdown 留言內容排版 */
+        .comment-blocks > div:nth-child(2),
+        .reply-blocks > div:nth-child(2) {
+            color: var(--card-text-color-main);
+            font-size: 1.45rem;
+            line-height: 1.7;
+            word-break: break-word;
+
+            p {
+                margin: 0.35rem 0;
+            }
+
+            a {
+                color: var(--accent-color);
+                text-decoration: underline;
+            }
+
+            blockquote {
+                margin: 0.6rem 0;
+                padding: 0.3rem 0.9rem;
+                border-left: 3px solid var(--card-separator-color);
+                color: var(--card-text-color-secondary);
+            }
+
+            code {
+                padding: 0.15rem 0.4rem;
+                border-radius: 4px;
+                background: var(--body-background);
+                font-family: var(--code-font-family);
+                font-size: 0.9em;
+            }
+
+            pre {
+                padding: 0.85rem 1rem;
+                border-radius: 8px;
+                background: var(--body-background);
+                overflow-x: auto;
+
+                code {
+                    padding: 0;
+                    background: none;
+                }
+            }
+
+            img {
+                max-width: 100%;
+                max-height: 360px;
+                border-radius: 8px;
+                margin-top: 0.4rem;
+            }
+        }
+
+        /* 子回覆巢狀縮排 */
+        .reply-blocks {
+            margin-top: 0.85rem;
+            margin-left: 1rem;
+            padding: 0.75rem 1rem;
+            border-left: 3px solid var(--card-separator-color);
+            border-radius: 0 8px 8px 0;
+            background: color-mix(in srgb, var(--body-background) 60%, transparent);
+
+            @media (max-width: 768px) {
+                margin-left: 0.5rem;
+                padding: 0.65rem 0.8rem;
+            }
+        }
+    }
+
+    /* 備用 Giscus 切換按鈕與容器 */
+    #giscus-spawn-btn {
+        margin-top: 1.5rem;
+        padding: 0.5rem 1.1rem;
+        border: 1px solid var(--card-separator-color);
+        border-radius: calc(var(--card-border-radius) * 0.7);
+        background: transparent;
+        color: var(--card-text-color-secondary);
+        font-family: inherit;
+        font-size: 1.3rem;
+        cursor: pointer;
+        transition: all 0.2s ease;
+
+        &:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+    }
+
+    #giscus-container {
+        margin-top: 1.25rem;
+        padding-top: 1.25rem;
+        border-top: 1px dashed var(--card-separator-color);
+    }
+}

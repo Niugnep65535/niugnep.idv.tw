@@ -1,5 +1,6 @@
 ---
 title: 自己的網域？
+description: 前提是你要註冊的是 .idv.tw ⋯
 date: 2026-09-17
 tags: ["網站", "部落格"]
 draft: false

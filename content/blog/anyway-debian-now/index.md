@@ -1,5 +1,7 @@
 ---
 title: 反正我現在用Debian
+image: debian-ubuntu.png
+description: 你們知道什麼是啪啪打臉嗎？
 date: 2026-08-16
 tags: ["Linux"]
 draft: false

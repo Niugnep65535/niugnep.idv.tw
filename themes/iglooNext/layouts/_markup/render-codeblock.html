@@ -1,8 +1,0 @@
-{{- $lang := .Type | default "text" -}}
-<div class="code-block-wrapper">
-  <div class="code-header">
-    <span class="code-lang">{{ $lang }}</span>
-    <button type="button" aria-label="複製程式碼" onclick="navigator.clipboard.writeText({{ .Inner }})">複製</button>
-  </div>
-  {{- highlight .Inner $lang .Options -}}
-</div>

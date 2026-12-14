@@ -1,5 +1,7 @@
 ---
 title: 自架真的好爽
+image: server-fastfetch-with-termux.png
+description: 這麼好的電腦，光跑桌面Linux豈不是浪費？所以我改造成了伺服器。
 date: 2026-10-16
 tags: ["Linux", "自架服務"]
 ---

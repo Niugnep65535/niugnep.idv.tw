@@ -1,5 +1,6 @@
 ---
 title: 我媽的Linux Mint使用記
+description: 昨天我讓我媽試用了一下Linux Mint，我現在不認為它是對新手最好的發行版了 
 date: 2026-07-29
 tags: ["Linux", "家庭"]
 draft: false

@@ -1,5 +1,7 @@
 ---
 title: 跳回Arch，但是我很幹
+image: back-to-arch.png
+description: 忙碌了一天之後我居然又跳到了Arch。我腦子大概是有泡。
 date: 2026-09-02
 tags: ["Linux", "個人隨筆"]
 draft: false

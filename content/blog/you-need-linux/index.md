@@ -1,5 +1,6 @@
 ---
 title: 你需要Linux，不要拖了
+description: 這樣我說話的口吻像是Wiwi官大為似的，但是這真的很重要。  
 date: 2026-07-31
 tags: ["Linux", "自由軟體"]
 draft: false

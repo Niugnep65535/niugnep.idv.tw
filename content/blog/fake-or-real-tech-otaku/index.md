@@ -1,5 +1,6 @@
 ---
 title: 真假技術宅
+description: 我之前看到Wiwi官大為寫的《假宅男 vs 真宅男》，其實挺有意思的，所以我就拿它來水一篇文章。  
 date: 2026-07-13
 tags: ["科技", "自由軟體"]
 draft: false

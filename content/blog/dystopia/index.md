@@ -1,9 +1,11 @@
 ---
 title: 反烏托邦是反烏托邦對立面
+image: dystopia.png
+description: Wiwi 說過兩次 Google AI 模式，然後我今天也來嘲笑了。
 date: 2026-11-19
 tags: ["科技", "網路文化"]
 ---
-Wiwi 說過[兩](https://wiwi.blog/blog/google-ai-search-sucks)[次](https://wiwi.blog/blog/tchaikovsky-nicechord) Google AI 模式，然後我今天也來嘲笑了
+Wiwi 說過[兩](https://wiwi.blog/blog/google-ai-search-sucks)[次](https://wiwi.blog/blog/tchaikovsky-nicechord) Google AI 模式，然後我今天也來嘲笑了。
 
 你們知道「自己是自己對立面」是什麼嗎？
 

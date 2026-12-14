@@ -1,5 +1,6 @@
 ---
 title: 「所以你才會被排擠」 feat. BlogBlogParty 12
+description: 她說的倒是沒錯。小學時候我也沒少遇到這方面問題。
 date: 2026-11-25
 tags: ["校園生活", "個人隨筆", "BlogBlog 同樂會"]
 ---

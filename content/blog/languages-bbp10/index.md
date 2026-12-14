@@ -1,5 +1,6 @@
 ---
 title: 靠腰 feat. BlogBlogParty 10
+description: 「幹」「靠」「夭壽」這真的是我日常生活中少數用得到閩南語的場景。
 date: 2026-10-07
 tags: ["網路文化", "BlogBlog 同樂會"]
 draft: false

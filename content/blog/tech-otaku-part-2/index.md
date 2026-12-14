@@ -1,5 +1,7 @@
 ---
 title: 技術宅．續
+image: crdroid-home.webp
+description: 書接上回，我提到了我之後的手機會刷掉，但這件事比我想像中來得早。
 date: 2026-07-22
 tags: ["Android", "自由軟體"]
 draft: false

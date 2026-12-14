@@ -1,5 +1,6 @@
 ---
 title: 現在的網站真的有點肥啊，JS濫用之術
+description: 實不相瞞，我也是Ivon的部落格讀者。 
 date: 2026-05-10
 tags: ["網站", "科技"]
 draft: false
