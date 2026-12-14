@@ -1,21 +1,52 @@
+
+{{- $pctx := . -}}
+{{- $pages := slice -}}
+
+{{- if .IsHome -}}
+  {{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections -}}
+{{- else -}}
+  {{- $pages = .Pages -}}
+{{- end -}}
+
+{{- $pages = $pages.ByDate.Reverse -}}
+
+{{- $limit := .Site.Config.Services.RSS.Limit -}}
+{{- if ge $limit 1 -}}
+  {{- $pages = $pages | first $limit -}}
+{{- end -}}
+
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
-<rss version="2.0">
-    <channel>
-        <title>{{ .Site.Title }}</title>
-        <link>{{ .Site.BaseURL }}</link>
-        <description>「{{ .Site.Title }}」裡面的訂閱</description>
-        <language>zh-Hant</language>
-        <lastBuildDate>{{ now.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
-        {{ range site.RegularPages }}
-        <item>
-            <title>{{ .Title }}</title>
-            <link>{{ .Permalink }}</link>
-            <guid>{{ .Permalink }}</guid>
-            <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
-            <description>
-                {{ .Content | htmlEscape }}
-            </description>
-        </item>
-        {{ end }}
-    </channel>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+
+  <channel>
+    <title>{{ .Site.Title }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>「Niugnep 的小窩」裡面的訂閱</description>
+    <language>{{ .Site.Language.LanguageCode }}</language>
+    <lastBuildDate>{{ now.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
+
+    {{- with .OutputFormats.Get "RSS" }}
+    <atom:link href="{{ .Permalink }}" rel="self" type="{{ .MediaType.Type }}" />
+    {{- end }}
+
+    {{- range $pages }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <guid>{{ .Permalink }}</guid>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+
+      {{- /* 純文字摘要 */}}
+      <description>{{ .Summary | plainify | htmlEscape }}</description>
+
+      {{- /* 完整 HTML 文章 */}}
+      <content:encoded>
+        {{- printf "<![CDATA[%s]]>" .Content | safeHTML -}}
+      </content:encoded>
+    </item>
+    {{- end }}
+
+  </channel>
 </rss>
