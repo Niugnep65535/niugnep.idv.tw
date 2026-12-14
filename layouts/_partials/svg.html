@@ -1,0 +1,3 @@
+{{- with resources.Get (printf "svg/%s" .) -}}
+  {{- .Content | safeHTML -}}
+{{- end -}}

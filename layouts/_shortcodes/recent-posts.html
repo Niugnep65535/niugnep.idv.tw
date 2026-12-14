@@ -1,0 +1,7 @@
+{{ with site.GetPage "blog" }}
+<ul>
+{{ range first 10 .RegularPages.ByDate.Reverse }}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></li>
+    {{ end }}
+</ul>
+{{ end }}
