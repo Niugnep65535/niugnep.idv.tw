@@ -1,0 +1,51 @@
+{{ define "main" }}
+  <h1 style="text-align: center;">404</h1>
+  <p style="text-align: center; cursor: pointer; user-select: none;"
+  onclick="this.innerHTML = this.innerHTML.endsWith('─┴')
+     ? '┳━┳ノ( OωOノ)' : '(╯>□<)╯︵┴─┴'">(╯>□<)╯︵┴─┴</p>
+  <div style="text-align: center;">
+    <p style="margin: 0;">你要找的網頁應該不存在</p>
+    <a href="/">首頁</a>
+  </div>
+{{ end }}
+
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}" dir="{{ or site.Language.Direction `ltr` }}" data-theme="catppuccin" data-color="latte">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>這裡什麼也沒有 | {{ site.Title }}</title>
+  {{ partialCached "head/css.html" . }}
+  {{ partialCached "head/js.html" . }}
+
+    <!-- 傳統網頁頁籤圖示 -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" href="/favicon.png">
+
+  <!-- Apple iOS / iPadOS 加入主畫面圖示 -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <!-- Android / Chrome 桌面捷徑與高解析度圖示 -->
+  <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
+</head>
+<body>
+  {{ partial "marquee.html" . }}
+  <header>
+    <div id="header">
+      {{ partial "header.html" . }}
+    </div>
+  </header>
+  {{ partial "search.html" (dict "menuID" "main" "page" .) }}
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer>
+    <div id="footer">
+      {{ partial "footer.html" . }}
+    </div>
+  </footer>
+</body>
+</html>
