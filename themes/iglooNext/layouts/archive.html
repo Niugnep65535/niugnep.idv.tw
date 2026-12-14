@@ -1,0 +1,33 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ with site.GetPage "blog" }}
+
+  {{- with site.Taxonomies.tags -}}
+  <ul class="post-tags">
+    {{- range .ByCount -}}
+      <li>
+        <a href="{{ .Page.RelPermalink }}">
+          {{ .Page.Title }} <span>({{ .Count }})</span>
+        </a>
+      </li>
+    {{- end -}}
+  </ul>
+  {{- end -}}
+
+  {{ range .RegularPages.GroupByDate "2006" }}
+  <h2 id="{{ .Key }}">{{ .Key }} <small>({{ len .Pages }})</small></h2>
+  
+  <ul class="archive-list">
+    {{ range .Pages }}
+    <li>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">
+        {{ .Date.Format "2006-01-02" }}
+      </time>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+  {{ end }}
+{{ end }}

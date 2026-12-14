@@ -3,7 +3,7 @@ baseurl: "https://niugnep.idv.tw/"
 locale: "zh-Hant"
 defaultContentLanguage: "zh-tw"
 title: "Niugnep 的小窩"
-theme: "mainTheme"
+theme: "iglooNext"
 
 # import hextra as module
 #module:
@@ -16,49 +16,52 @@ markup:
     renderer:
       unsafe: true
 
+  # enable hextra syntax highlight
+  highlight:
+    noClasses: false
+
 menu:
   main:
-    - name: "文章串"
+    - name: "📜"
       url: /blog
       weight: 1
 
-    - name: "歷年"
+    - name: "🗓️"
       url: /archives
       weight: 2
 
-    - name: "筆記"
+    - name: "📕"
       url: /note
-      weight: 2
-
-    - name: "部落捲"
-      url: /blogroll
       weight: 3
 
-    - name: "關於"
-      url: /about
+    - name: "🔗"
+      url: /blogroll
       weight: 4
 
-    - name: "愛用"
-      url: /use
+    - name: "🐧"
+      url: /about
       weight: 5
 
-    - name: "近況"
-      url: /now
+    - name: "💻"
+      url: /use
       weight: 6
 
-    - name: "存檔點"
-      url: /checkpoint
+    - name: "⏳"
+      url: /now
       weight: 7
-      
-    - name: "誰來我家"
-      url: /guestbook
+
+    - name: "💾"
+      url: /checkpoint
       weight: 8
-  
+      
+    - name: "💬"
+      url: /guestbook
+      weight: 9
+
 params:
   marqueeSpeed: 80
   marqueeItems:
     - Google 正在改變人們安裝軟體的方式，阻止他們是***所有人***的責任。詳情見 [keepandroidopen.org](https://keepandroidopen.org)
-    - 喜報：本站的重構爆炸了，不幹了
     - 十二月的 [BlogBlog 同樂會](https://blogblog.club/party)：「[人際關係與頻率](https://blog.nudoragon.com/post/336/blogblog-party-relationship)」熱烈進行中！
     - 恭喜[龍女](https://blog.nudoragon.com/post/473)，[錄取了碩班](https://blog.nudoragon.com/post/473)！
 

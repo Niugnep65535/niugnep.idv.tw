@@ -1,0 +1,11 @@
+<div class="marquee">
+  <div class="marquee-track">
+    {{ range site.Params.marqueeItems }}
+        <span>{{ . | markdownify }}</span>
+    {{ end }}
+    
+    {{ range site.Params.marqueeItems }}
+        <span aria-hidden="true">{{ . | markdownify }}</span>
+    {{ end }}
+  </div>
+</div>
