@@ -1,26 +1,34 @@
 # config/_default/menus.toml
 
 [[main]]
-    identifier = "blog"
-    name = "文章"
-    url = "/blog"
+    identifier = "about"
+    name = "我是誰"
+    url = "/about"
     weight = 1
     [main.params]
-        icon = "article"
+        icon = "user"
 
 [[main]]
-    identifier = "archives"
-    name = "封存文章"
-    url = "/archives"
+    identifier = "now"
+    name = "近況"
+    url = "/now"
     weight = 2
     [main.params]
-        icon = "archives"
+        icon = "hourglass"
+
+[[main]]
+    identifier = "blog"
+    name = "所有文章"
+    url = "/blog"
+    weight = 3
+    [main.params]
+        icon = "article"
 
 [[main]]
     identifier = "note"
     name = "筆記"
     url = "/note"
-    weight = 3
+    weight = 4
     [main.params]
         icon = "notebook"
 
@@ -28,49 +36,25 @@
     identifier = "blogroll"
     name = "部落捲"
     url = "/blogroll"
-    weight = 4
+    weight = 5
     [main.params]
         icon = "link"
 
 [[main]]
-    identifier = "about"
-    name = "關於"
-    url = "/about"
-    weight = 5
+    identifier = "guestbook"
+    name = "誰來我家"
+    url = "/guestbook"
+    weight = 6
     [main.params]
-        icon = "user"
+        icon = "messages"
 
 [[main]]
     identifier = "use"
     name = "用的"
     url = "/use"
-    weight = 6
-    [main.params]
-        icon = "device-laptop"
-
-[[main]]
-    identifier = "now"
-    name = "近況"
-    url = "/now"
     weight = 7
     [main.params]
-        icon = "hourglass"
-
-[[main]]
-    identifier = "checkpoint"
-    name = "存檔點"
-    url = "/checkpoint"
-    weight = 8
-    [main.params]
-        icon = "device-floppy"
-
-[[main]]
-    identifier = "guestbook"
-    name = "留言板"
-    url = "/guestbook"
-    weight = 9
-    [main.params]
-        icon = "messages"
+        icon = "device-laptop"
 
 [[social]]
     identifier = "github"

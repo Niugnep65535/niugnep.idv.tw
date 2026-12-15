@@ -1,0 +1,460 @@
+$color: var(--code-text-color);
+$background-color: var(--code-background-color);
+$error-color: #d64b72;
+$keyword-color: #3164ff;
+$text-color: $color;
+$name-color: #6254c7;
+$literal-color: #168b91;
+$highlight-background-color: rgba(49, 100, 255, 0.14);
+$line-number-color: #7f96bb;
+$operator-color: #8457d9;
+$number-color: #7654cf;
+$comment-color: #7183a8;
+
+[data-scheme="dark"] {
+    $error-color: #ff7b9c;
+    $keyword-color: #82a3ff;
+    $name-color: #a9a0ff;
+    $literal-color: #7ddbd5;
+    $highlight-background-color: rgba(255, 255, 255, 0.08);
+    $line-number-color: #758bbd;
+    $operator-color: #c0a0ff;
+    $number-color: #b7a0ff;
+    $comment-color: #8295bd;
+}
+
+
+/* Background */
+.chroma {
+    color: $color;
+    background-color: $background-color;
+}
+
+/* Other */
+.chroma .x {
+}
+
+/* Error */
+.chroma .err {
+    color: $error-color;
+}
+
+/* LineTableTD */
+.chroma .lntd {
+    vertical-align: top;
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+/* LineTable */
+.chroma .lntable {
+    border-spacing: 0;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    width: 100%;
+    display: block;
+
+    > tbody {
+        display: block;
+        width: 100%;
+        > tr {
+            display: flex;
+            width: 100%;
+            > td:last-child {
+                overflow-x: auto;
+            }
+        }
+    }
+}
+
+/* LineHighlight */
+.chroma .hl {
+    display: block;
+    width: 100%;
+    background-color: $highlight-background-color;
+}
+
+/* LineNumbersTable */
+.chroma .lnt {
+    margin-right: 0;
+    user-select: none;
+    padding: 0 0.4em 0 0.4em;
+    color: $line-number-color;
+    display: block;
+}
+
+/* Optimise code block selection experience */
+span.line {
+    margin-left: 0.4em;
+}
+
+/* LineNumbers */
+.chroma .ln {
+    margin-right: 0.4em;
+    padding: 0 0.4em 0 0.4em;
+    color: $line-number-color;
+}
+
+/* Keyword */
+.chroma .k {
+    color: $keyword-color;
+}
+
+/* KeywordConstant */
+.chroma .kc {
+    color: $keyword-color;
+}
+
+/* KeywordDeclaration */
+.chroma .kd {
+    color: $keyword-color;
+}
+
+/* KeywordNamespace */
+.chroma .kn {
+    color: $operator-color;
+}
+
+/* KeywordPseudo */
+.chroma .kp {
+    color: $keyword-color;
+}
+
+/* KeywordReserved */
+.chroma .kr {
+    color: $keyword-color;
+}
+
+/* KeywordType */
+.chroma .kt {
+    color: $keyword-color;
+}
+
+/* Name */
+.chroma .n {
+    color: $text-color;
+}
+
+/* NameAttribute */
+.chroma .na {
+    color: $name-color;
+}
+
+/* NameBuiltin */
+.chroma .nb {
+    color: $text-color;
+}
+
+/* NameBuiltinPseudo */
+.chroma .bp {
+    color: $text-color;
+}
+
+/* NameClass */
+.chroma .nc {
+    color: $name-color;
+}
+
+/* NameConstant */
+.chroma .no {
+    color: $keyword-color;
+}
+
+/* NameDecorator */
+.chroma .nd {
+    color: $name-color;
+}
+
+/* NameEntity */
+.chroma .ni {
+    color: $text-color;
+}
+
+/* NameException */
+.chroma .ne {
+    color: $name-color;
+}
+
+/* NameFunction */
+.chroma .nf {
+    color: $name-color;
+}
+
+/* NameFunctionMagic */
+.chroma .fm {
+    color: $text-color;
+}
+
+/* NameLabel */
+.chroma .nl {
+    color: $text-color;
+}
+
+/* NameNamespace */
+.chroma .nn {
+    color: $text-color;
+}
+
+/* NameOther */
+.chroma .nx {
+    color: $name-color;
+}
+
+/* NameProperty */
+.chroma .py {
+    color: $text-color;
+}
+
+/* NameTag */
+.chroma .nt {
+    color: $operator-color;
+}
+
+/* NameVariable */
+.chroma .nv {
+    color: $text-color;
+}
+
+/* NameVariableClass */
+.chroma .vc {
+    color: $text-color;
+}
+
+/* NameVariableGlobal */
+.chroma .vg {
+    color: $text-color;
+}
+
+/* NameVariableInstance */
+.chroma .vi {
+    color: $text-color;
+}
+
+/* NameVariableMagic */
+.chroma .vm {
+    color: $text-color;
+}
+
+/* Literal */
+.chroma .l {
+    color: $number-color;
+}
+
+/* LiteralDate */
+.chroma .ld {
+    color: $literal-color;
+}
+
+/* LiteralString */
+.chroma .s {
+    color: $literal-color;
+}
+
+/* LiteralStringAffix */
+.chroma .sa {
+    color: $literal-color;
+}
+
+/* LiteralStringBacktick */
+.chroma .sb {
+    color: $literal-color;
+}
+
+/* LiteralStringChar */
+.chroma .sc {
+    color: $literal-color;
+}
+
+/* LiteralStringDelimiter */
+.chroma .dl {
+    color: $literal-color;
+}
+
+/* LiteralStringDoc */
+.chroma .sd {
+    color: $literal-color;
+}
+
+/* LiteralStringDouble */
+.chroma .s2 {
+    color: $literal-color;
+}
+
+/* LiteralStringEscape */
+.chroma .se {
+    color: $number-color;
+}
+
+/* LiteralStringHeredoc */
+.chroma .sh {
+    color: $literal-color;
+}
+
+/* LiteralStringInterpol */
+.chroma .si {
+    color: $literal-color;
+}
+
+/* LiteralStringOther */
+.chroma .sx {
+    color: $literal-color;
+}
+
+/* LiteralStringRegex */
+.chroma .sr {
+    color: $literal-color;
+}
+
+/* LiteralStringSingle */
+.chroma .s1 {
+    color: $literal-color;
+}
+
+/* LiteralStringSymbol */
+.chroma .ss {
+    color: $literal-color;
+}
+
+/* LiteralNumber */
+.chroma .m {
+    color: $number-color;
+}
+
+/* LiteralNumberBin */
+.chroma .mb {
+    color: $number-color;
+}
+
+/* LiteralNumberFloat */
+.chroma .mf {
+    color: $number-color;
+}
+
+/* LiteralNumberHex */
+.chroma .mh {
+    color: $number-color;
+}
+
+/* LiteralNumberInteger */
+.chroma .mi {
+    color: $number-color;
+}
+
+/* LiteralNumberIntegerLong */
+.chroma .il {
+    color: $number-color;
+}
+
+/* LiteralNumberOct */
+.chroma .mo {
+    color: $number-color;
+}
+
+/* Operator */
+.chroma .o {
+    color: $operator-color;
+}
+
+/* OperatorWord */
+.chroma .ow {
+    color: $operator-color;
+}
+
+/* Punctuation */
+.chroma .p {
+    color: $text-color;
+}
+
+/* Comment */
+.chroma .c {
+    color: $comment-color;
+}
+
+/* CommentHashbang */
+.chroma .ch {
+    color: $comment-color;
+}
+
+/* CommentMultiline */
+.chroma .cm {
+    color: $comment-color;
+}
+
+/* CommentSingle */
+.chroma .c1 {
+    color: $comment-color;
+}
+
+/* CommentSpecial */
+.chroma .cs {
+    color: $comment-color;
+}
+
+/* CommentPreproc */
+.chroma .cp {
+    color: $comment-color;
+}
+
+/* CommentPreprocFile */
+.chroma .cpf {
+    color: $comment-color;
+}
+
+/* Generic */
+.chroma .g {
+}
+
+/* GenericDeleted */
+.chroma .gd {
+    color: $operator-color;
+}
+
+/* GenericEmph */
+.chroma .ge {
+    font-style: italic;
+}
+
+/* GenericError */
+.chroma .gr {
+}
+
+/* GenericHeading */
+.chroma .gh {
+}
+
+/* GenericInserted */
+.chroma .gi {
+    color: $name-color;
+}
+
+/* GenericOutput */
+.chroma .go {
+}
+
+/* GenericPrompt */
+.chroma .gp {
+}
+
+/* GenericStrong */
+.chroma .gs {
+    font-weight: bold;
+}
+
+/* GenericSubheading */
+.chroma .gu {
+    color: $comment-color;
+}
+
+/* GenericTraceback */
+.chroma .gt {
+}
+
+/* GenericUnderline */
+.chroma .gl {
+}
+
+/* TextWhitespace */
+.chroma .w {
+}

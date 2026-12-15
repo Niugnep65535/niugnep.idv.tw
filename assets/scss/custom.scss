@@ -2,7 +2,7 @@
    但是可以把它的 font family 找出來 */
 @use 'comments';
 @use 'vars';
-@import url('https://fonts.googleapis.com/css2?family=Huninn&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import 'https://fonts.googleapis.com/css2?family=Huninn&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap';
 
 @font-face {
     font-family:'NerdFontsSymbols Nerd Font';
@@ -16,4 +16,22 @@
   font-family: "NerdFontsSymbols Nerd Font", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
+}
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-color) transparent;
+
+    &::-webkit-scrollbar {
+        width: 4px;
+    }
+    &::-webkit-scrollbar-thumb {
+        background-color: var(--scrollbar-color);
+        border-radius: 4px;
+    }
+}
+
+:root {
+    --base-font-family: "Huninn", var(--sys-font-family), sans-serif;
+    --code-font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
 }

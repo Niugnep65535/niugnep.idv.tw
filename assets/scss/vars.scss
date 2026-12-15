@@ -1,4 +1,98 @@
 :root {
-    --base-font-family: "Huninn", var(--sys-font-family), sans-serif;
-    --code-font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
+    --body-background: #dee6ff;
+
+    --accent-color: #3164ff;
+    --accent-color-darker: #002fba;
+    --accent-color-text: #fff;
+
+    --body-text-color: #000750;
+
+    --card-background: #fff;
+    --card-background-selected: #eaeaea;
+
+    --card-text-color-main: #000927;
+    --card-text-color-secondary: #494a62;
+    --card-text-color-tertiary: #4a526d;
+
+    --card-separator-color: rgba(156, 156, 230, 0.5);
+
+    --blockquote-background-color: rgb(205, 216, 255);
+
+    --alert-note-color: #4da3ff;
+    --alert-note-background: rgba(77, 163, 255, 0.08);
+
+    --alert-tip-color: #3fb950;
+    --alert-tip-background: rgba(63, 185, 80, 0.08);
+
+    --alert-important-color: #8457d9;
+    --alert-important-background: rgba(130, 80, 223, 0.08);
+
+    --alert-warning-color: #d29922;
+    --alert-warning-background: rgba(210, 153, 34, 0.1);
+
+    --alert-caution-color: #f85149;
+    --alert-caution-background: rgba(248, 81, 73, 0.1);
+
+    --link-background-color: 214, 239, 255;
+    --link-background-opacity: 0.5;
+    --link-background-opacity-hover: 0.7;
+
+    --code-background-color: rgba(74, 102, 255, 0.25);
+    --code-text-color: #00026e;
+
+    --table-border-color: #d4deff;
+    --tr-even-background-color: #eaedff;
+
+    --kbd-border-color: #dadada;
+
+    --pre-text-color: var(--code-text-color);
+    --pre-background-color: var(--code-background-color);
+
+    --shadow-l1:
+        0px var(--shadow-l1-y) var(--shadow-l1-blur) rgba(0, 0, 0, 0.04),
+        0px 0px 2px rgba(0, 0, 0, 0.06),
+        0px 0px 1px rgba(0, 0, 0, 0.04);
+
+    --shadow-l2:
+        0px var(--shadow-l2-y) var(--shadow-l2-blur) rgba(0, 0, 0, 0.04),
+        0px 2px 6px rgba(0, 0, 0, 0.04),
+        0px 0px 1px rgba(0, 0, 0, 0.04);
+
+    --mermaid-toolbar-btn-bg: rgba(224, 233, 255, 0.95);
+    --mermaid-toolbar-btn-text: #0714d5;
+
+    --scrollbar-color: rgba(255, 255, 255, 0.2);
+
+    &[data-scheme="dark"] {
+        --body-background: #141c36;
+        --background-dot-color: #1e294b;
+
+        --accent-color: #5e86fe;
+        --accent-color-darker: #98b2ff;
+        --accent-color-text: #000;
+
+        --body-text-color: rgba(194, 211, 255, 0.863);
+
+        --card-background: #111538;
+        --card-background-selected: rgba(63, 114, 255, 0.141);
+
+        --card-text-color-main: rgba(255, 255, 255, 0.9);
+        --card-text-color-secondary: rgba(171, 202, 255, 0.7);
+        --card-text-color-tertiary: rgba(167, 209, 255, 0.5);
+
+        --card-separator-color: rgba(255, 255, 255, 0.12);
+
+        --code-background-color: #232d63;
+        --code-text-color: rgba(255, 255, 255, 0.9);
+
+        --table-border-color: #232f89;
+        --tr-even-background-color: #151d55;
+
+        --blockquote-background-color: rgb(75 75 75);
+
+        --mermaid-toolbar-btn-bg: rgba(0, 0, 0, 0.85);
+        --mermaid-toolbar-btn-text: #eee;
+        --scrollbar-color: rgba(255, 255, 255, 0.2);
+    }
+    @import "hcommon.scss"; 
 }

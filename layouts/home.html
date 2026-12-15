@@ -1,5 +1,6 @@
 {{ define "main" }}
     {{- $paginator := partial "helper/paginator.html" . -}}
+    {{ if not (gt .Paginator.PageNumber 1) }}
     <div class="article-page">
         <article class="main-article">
             <section class="article-content">
@@ -7,6 +8,7 @@
             </section>
         </article>
     </div>
+    {{ end }}
 
     <section class="article-list">
         {{ range $index, $element := $paginator.Pages }}
