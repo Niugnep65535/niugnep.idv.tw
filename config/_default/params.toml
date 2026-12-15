@@ -3,7 +3,7 @@ mainSections = ["blog"]
 # Output page's full content in RSS.
 rssFullContent = true
 favicon        = "img/favicon.png"
-
+tags = true
 # Accepted values: "default", "lastmod"
 # default = see https://gohugo.io/quick-reference/glossary/#default-sort-order
 # lastmod = sort by last modified date, in descending order
@@ -40,11 +40,11 @@ SortBy              = "default"
 
 [widgets]
     homepage = [
-        { type = "archives", params = { limit = 5 } },
         { type = "tag-cloud", params = { limit = 10 } },
-        { type = "search" },
     ]
-    page = [{ type = "toc" }]
+    page     = [
+        { type = "toc" },
+    ]
 
 [opengraph.twitter]
     site = ""
