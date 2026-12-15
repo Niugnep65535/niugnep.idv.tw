@@ -19,7 +19,7 @@ comments: false
  * 軟體開發：分享一些本人開發的小工具。
  * 日常隨筆：日常生活遇到的瑣事。（簡稱[幹話](https://niugnep.idv.tw/tags/%E5%B9%B9%E8%A9%B1)）
  
-本站透過 Hugo 架設，使用自製的主題。
+本站透過 Hugo 架設，使用 Stack 主題。
 
 本站重構尚未完成，敬請期待。
 
@@ -39,7 +39,11 @@ comments: false
 
 喜歡程式跟自由軟體，但是不喜歡學校資訊課[^1]；喜歡獨立遊戲，對 AAA 大作不屑一顧。
 
-此外還是個音樂重度依賴戶，曾經用 [ArchiveTune](https://github.com/rukamori/ArchiveTune) 聽出 1337 分鐘的成績。
+此外還是個：
+* 音樂重度依賴戶，曾經用 [ArchiveTune](https://github.com/rukamori/ArchiveTune) 聽出 1337 分鐘的成績。
+* Fossify 捐助者，購買了 [Fossify Thank You](https://www.fossify.org/apps/thank-you/)。
+* 技藝班學生。
+* Arch Linux 使用者。（btw）
 
 我目前主要是以開源理念為主，而非自由軟體理念。此事我會在 2026 年度回顧提到。
 
@@ -52,6 +56,7 @@ comments: false
  * Codeberg：[@niugnep87](https://codeberg.org/niugnep87)
  * YouTube：[@StupidestJack](https://www.youtube.com/@StupidestJack)
  * Bluesky：[@niugnep.idv.tw](https://bsky.app/profile/niugnep.idv.tw)
+ * X：[@niugnep87](https://x.com/niugnep87)
 
 因為我不想變成[殭屍](https://wiwi.blog/blog/meta-ai-cloning-patent)，本人已經將Meta帳號停用或刪除。任何宣稱是我的Meta相關帳號都是假的 / 沒清乾淨的分帳。
 
