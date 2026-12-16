@@ -3,8 +3,37 @@
 
 ---
 
-<!-- csr -> 自製ssg -> papermod -> glassmod 
--> stack -> hextra -> hextra catppuccin -> theme1 -> theme1 home -> stack -->
+> [!CAUTION] 快點去唸書！
+> 距離 116 會考還有 <span id="fucking-cap-countdown"></span>
+
+<div id="countdown"></div>
+
+<script>
+  const targetTime = new Date('2027-05-15T00:00:00+08:00').getTime();
+  const el = document.querySelector('#fucking-cap-countdown');
+  const pad = (n) => String(n).padStart(2, '0');
+
+  function updateCountdown() {
+    const diff = targetTime - Date.now();
+
+    if (diff <= 0) {
+      el.textContent = '0天 00:00:00';
+      clearInterval(timer);
+      return;
+    }
+
+    const days = Math.floor(diff / 86400000);
+    const hours = Math.floor((diff % 86400000) / 3600000);
+    const minutes = Math.floor((diff % 3600000) / 60000);
+    const seconds = Math.floor((diff % 60000) / 1000);
+
+    el.textContent = `${days}天 ${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
+  }
+
+  updateCountdown(); // 頁面載入先執行一次，避免前 1 秒空白
+  const timer = setInterval(updateCountdown, 1000);
+</script>
+
 這是我小窩的第 10 個版本。如果你不知道看啥，可以看看這些地方：  
 [關於](/about) / [部落捲](/blogroll) / [現狀](/now)
 
