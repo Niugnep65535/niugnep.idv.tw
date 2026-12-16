@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="not-found-card">
+  <h1 style="text-align: center; color: var(--body-text-color);">404</h1>
+  <p style="text-align: center; color: var(--body-text-color); cursor: pointer; user-select: none;"
+  onclick="this.innerHTML = this.innerHTML.endsWith('─┴')
+     ? '┳━┳ノ( OωOノ)' : '(╯>□<)╯︵┴─┴'">(╯>□<)╯︵┴─┴</p>
+  <div style="text-align: center;">
+    <p style="margin: 0; color: var(--body-text-color);">你要找的網頁應該不存在</p>
+    <a href="/">首頁</a>
+  </div>
+</div>
+{{ end }}
