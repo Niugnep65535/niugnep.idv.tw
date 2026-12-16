@@ -63,36 +63,62 @@
 
     --scrollbar-color: rgba(255, 255, 255, 0.2);
 
-    &[data-scheme="dark"] {
-        --body-background: #141c36;
-        --background-dot-color: #1e294b;
-
-        --accent-color: #5e86fe;
-        --accent-color-darker: #98b2ff;
-        --accent-color-text: #000;
-
-        --body-text-color: rgba(194, 211, 255, 0.863);
-
-        --card-background: #111538;
-        --card-background-selected: rgba(63, 114, 255, 0.141);
-
-        --card-text-color-main: rgba(255, 255, 255, 0.9);
-        --card-text-color-secondary: rgba(171, 202, 255, 0.7);
-        --card-text-color-tertiary: rgba(167, 209, 255, 0.5);
-
-        --card-separator-color: rgba(255, 255, 255, 0.12);
-
-        --code-background-color: #232d63;
-        --code-text-color: rgba(255, 255, 255, 0.9);
-
-        --table-border-color: #232f89;
-        --tr-even-background-color: #151d55;
-
-        --blockquote-background-color: rgb(75 75 75);
-
-        --mermaid-toolbar-btn-bg: rgba(0, 0, 0, 0.85);
-        --mermaid-toolbar-btn-text: #eee;
-        --scrollbar-color: rgba(255, 255, 255, 0.2);
-    }
     @import "hcommon.scss"; 
+}
+
+:root[data-scheme="dark"] {
+    --body-background: #141c36;
+    --background-dot-color: #1e294b;
+
+    --accent-color: #648aff;
+    --accent-color-darker: #a3baff;
+    --accent-color-text: #080f27;
+
+    --body-text-color: #d1dcff;
+
+    --card-background: #192142;
+    --card-background-selected: #25325d;
+
+    --card-text-color-main: #f0f3ff;
+    --card-text-color-secondary: #b4c3ec;
+    --card-text-color-tertiary: #91a3d0;
+
+    --card-separator-color: rgba(170, 190, 255, 0.13);
+
+    --blockquote-background-color: #202c50;
+
+    --alert-note-color: #62b5ff;
+    --alert-note-background: rgba(77, 163, 255, 0.12);
+
+    --alert-tip-color: #57d68d;
+    --alert-tip-background: rgba(63, 185, 80, 0.12);
+
+    --alert-important-color: #b69aff;
+    --alert-important-background: rgba(130, 80, 223, 0.14);
+
+    --alert-warning-color: #f0bd58;
+    --alert-warning-background: rgba(210, 153, 34, 0.13);
+
+    --alert-caution-color: #ff7777;
+    --alert-caution-background: rgba(248, 81, 73, 0.13);
+
+    --link-background-color: 100, 145, 255;
+    --link-background-opacity: 0.16;
+    --link-background-opacity-hover: 0.25;
+
+    --code-background-color: #232f5c;
+    --code-text-color: #dce5ff;
+
+    --table-border-color: #303e70;
+    --tr-even-background-color: #192344;
+
+    --kbd-border-color: #46557e;
+
+    --pre-text-color: var(--code-text-color);
+    --pre-background-color: var(--code-background-color);
+
+    --mermaid-toolbar-btn-bg: rgba(8, 15, 39, 0.92);
+    --mermaid-toolbar-btn-text: #c5d5ff;
+
+    --scrollbar-color: rgba(190, 210, 255, 0.22);
 }
