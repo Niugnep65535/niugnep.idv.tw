@@ -1,6 +1,8 @@
 ---
-title: 再九天就...
+title: "再九天就..."
 date: 2026/12/16
+description: 聖誕節要到了，突然想到挖個墳
+tags: ["科技", "個人隨筆"]
 ---
 ## [2021/12/10](https://mamegoodbean.pixnet.net/blog/posts/16024943001)
 再15天就要聖誕節了，大家開心嗎？
