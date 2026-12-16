@@ -3,6 +3,7 @@ title: 給我個（Hugo）主題
 image: fucking-layout.png
 description: 我不想做自製主題了。
 date: 2026-12-14T18:56:00+08:00
+tags: ["部落格", "網站"]
 ---
 我不想做自製主題了。
 
