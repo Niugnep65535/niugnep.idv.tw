@@ -4,7 +4,8 @@
 ---
 
 > [!CAUTION] 快點去唸書！
-> 距離 116 會考還有 <span id="fucking-cap-countdown"></span>
+> 距離 116 會考還有 <span id="fucking-cap-countdown"></span>。<br>
+> （116 年 5 月 15 日 ~ 16 日）
 
 <div id="countdown"></div>
 
@@ -27,7 +28,7 @@
     const minutes = Math.floor((diff % 3600000) / 60000);
     const seconds = Math.floor((diff % 60000) / 1000);
 
-    el.textContent = `${days}天 ${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
+    el.textContent = `${days} 天 ${pad(hours)} 時 ${pad(minutes)} 分 ${pad(seconds)} 秒`;
   }
 
   updateCountdown(); // 頁面載入先執行一次，避免前 1 秒空白
