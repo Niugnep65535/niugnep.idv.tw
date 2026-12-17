@@ -1,13 +1,13 @@
 ---
-title: 關於我
-date: 2026-12-14
+title: 我是誰
+date: 2026-12-17
 draft: false
 comments: false
 ---
-> 站在原地看著天空，  
-> 也被我們誤認成了一種錯。
+> 站在原地看著天空，也被我們誤認成了一種錯；  
+> 又有多少哥白尼，因此放棄了地動說？
 >
->  -- 烏托邦 P《落花後日談》
+>  -- 烏托邦 P[《落花後日談》](https://music.youtube.com/watch?v=4NDnWa2thYY)
 
 歡迎來到 Niugnep 的小窩！
 
@@ -26,6 +26,10 @@ comments: false
 所有文章基於 CC BY-SA 4.0 發布，在標注作者的前提下允許改作、引用或商業使用。但我並不喜歡全文搬運。
 
 如果想要，也請訂閱本站的RSS。（[所有內容](/index.xml) / [僅部落格文章](/blog/index.xml) / [僅存檔點](/checkpoint/index.xml)）
+
+> [!TIP] 狀態紀錄
+> 目前連續發文 {{< streak >}} 天  
+> 最佳紀錄：{{< max-streak >}} 天
 
 ### AI 使用
 對於文章內容：本部落格部分文章內容由 AI 建議，部分示範程式碼由 AI 直接產生。但是不會有直接複製貼上的狀況

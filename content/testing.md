@@ -93,3 +93,7 @@ date: {i['updated']}
         f.write(md)
     print(f'Generated YouTube: {i["url"].split('/')[-1].split('=')[-1]}.')
 ```
+
+~~delete~~
+**bold**
+*ilatic*

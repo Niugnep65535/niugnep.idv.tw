@@ -2,7 +2,7 @@
    但是可以把它的 font family 找出來 */
 @use 'comments';
 @use 'vars';
-@import 'https://fonts.googleapis.com/css2?family=Huninn&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap';
+@import url('https://fonts.googleapis.com/css2?family=Huninn&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Noto+Sans+TC:wght@100..900&display=swap');
 
 @font-face {
     font-family:'NerdFontsSymbols Nerd Font';
@@ -34,4 +34,21 @@
 :root {
     --base-font-family: "Huninn", var(--sys-font-family), sans-serif;
     --code-font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
+}
+
+hr {
+    /* Stack 的分隔線是寫死的 height 跟 width，然後設定背景顏色 */
+    background: none !important; 
+    width: auto !important;
+    height: auto !important;
+    text-align: center;
+}
+hr::after {
+    content: "♡♥♡♥♡";
+    color: var(--body-text-color);
+    letter-spacing: 1em;
+    font-family: 'Noto Sans TC';  /* 粉圓的兩種愛心大小對不上 */
+}
+blockquote {
+    padding: 5px 20px !important;
 }
