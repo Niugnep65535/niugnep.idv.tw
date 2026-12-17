@@ -2,6 +2,8 @@
    但是可以把它的 font family 找出來 */
 @use 'comments';
 @use 'vars';
+@use 'festival';
+@use 'snow';
 @import url('https://fonts.googleapis.com/css2?family=Huninn&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Noto+Sans+TC:wght@100..900&display=swap');
 
 @font-face {
@@ -51,4 +53,45 @@ hr::after {
 }
 blockquote {
     padding: 5px 20px !important;
+}
+
+#dark-mode-toggle {
+    user-select: none;
+}
+
+.spoiler-text {
+  // 預設降級方案（不支援 filter: blur 的裝置）：黑底黑字
+  color: #000;
+  background-color: #000;
+  transition: color 0.3s, background-color 0.3s, filter 0.3s;
+  cursor: help;
+
+  * {
+    color: inherit;
+    background-color: inherit;
+    transition: inherit;
+  }
+
+  &:hover {
+    color: #fff;
+  }
+
+  // 支援模糊效果的裝置：改用模糊
+  @supports (filter: blur(5px)) {
+    color: inherit;
+    background-color: transparent;
+    filter: blur(5px);
+    user-select: none; // 避免沒 hover 就意外反白複製
+
+    * {
+      color: revert;
+      background-color: revert;
+    }
+
+    &:hover {
+      color: inherit;
+      filter: blur(0);
+      user-select: auto;
+    }
+  }
 }

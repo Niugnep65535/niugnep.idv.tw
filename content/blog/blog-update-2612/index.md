@@ -81,7 +81,7 @@ tags: ["網站", "程式開發"]
 （網址自己找）
 
 ## 銘謝
-這部份就是本次重構的{{< ruby text="借鑒" tip="受害" >}} 名單了。
+這部份就是本次重構的{{< ruby text="借鑒" tip="受害" >}}名單了。
 * 全新主題 - [Catppuccin](https://catppuccin.com/)、[Hextra](https://imfing.github.io/hextra/)（動力來源，TailwindCSS 的主題改不動啊）
 * 文章串 - [Wiwi.Blog](https://wiwi.blog)
 * 烘培雞 - [SamHacker](https://samhacker.xyz)

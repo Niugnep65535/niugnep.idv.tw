@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}" dir="{{ default `ltr` .Language.Direction }}">
+    <head>
+        {{- partial "head/head.html" . -}}
+        {{- block "head" . -}}{{ end }}
+        {{- with site.Params.niugnep.js.head -}}
+            {{- range . -}}
+                {{- $path := printf "js/%s" . -}}
+                {{- with resources.Get $path -}}
+                {{- $js := . -}}
+                {{- if hugo.IsProduction -}}
+                    {{- $js = $js | js.Build | minify | fingerprint -}}
+                {{- end -}}
+                <script src="{{ $js.RelPermalink }}"{{ if hugo.IsProduction }} integrity="{{ $js.Data.Integrity }}" crossorigin="anonymous"{{ end }}></script>
+                {{- else -}}
+                {{- warnf "niugnep.js.head: 找不到資源檔案 assets/%s" $path -}}
+                {{- end -}}
+            {{- end -}}
+        {{- end -}}
+    </head>
+    <body class="{{ block `body-class` . }}{{ end }}">
+        {{- partial "head/colorScheme" . -}}
+
+        {{/* The container is wider when there's any activated widget */}}
+        {{- $hasWidget := false -}}
+        {{- range .Site.Params.widgets -}}
+            {{- if gt (len .) 0 -}}
+                {{- $hasWidget = true -}}
+            {{- end -}}
+        {{- end -}}
+        <div class="container main-container flex on-phone--column {{ if $hasWidget }}extended{{ else }}compact{{ end }}">
+            {{- block "left-sidebar" . -}}
+                {{ partial "sidebar/left.html" . }}
+            {{- end -}}
+            {{- block "right-sidebar" . -}}{{ end }}
+            <main class="main full-width">
+                {{- block "main" . }}{{- end }}
+            </main>
+        </div>
+        {{ partial "footer/include.html" . }}
+
+        {{- with site.Params.niugnep.js.body -}}
+            {{- range . -}}
+                {{- $path := printf "js/%s" . -}}
+                {{- with resources.Get $path -}}
+                {{- $js := . -}}
+                {{- if hugo.IsProduction -}}
+                    {{- $js = $js | js.Build | minify | fingerprint -}}
+                {{- end -}}
+                <script src="{{ $js.RelPermalink }}" defer{{ if hugo.IsProduction }} integrity="{{ $js.Data.Integrity }}" crossorigin="anonymous"{{ end }}></script>
+                {{- else -}}
+                {{- warnf "niugnep.js.body: 找不到資源檔案 assets/%s" $path -}}
+                {{- end -}}
+            {{- end -}}
+        {{- end -}}
+    </body>
+</html>

@@ -1,0 +1,22 @@
+[data-festival=true] #festival-toggle {
+    color: var(--accent-color);
+    font-weight: 700;
+}
+#festival-toggle {
+    margin-top: auto;
+    color: var(--body-text-color);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: var(--menu-icon-separation);
+    transition: color 0.3s;
+    user-select: none;
+}
+[data-festival=true] #festival-toggle  {
+    .icon-tabler-toggle-left { display: none; }
+    .icon-tabler-toggle-right { display: unset; }
+}
+#festival-toggle  {
+    .icon-tabler-toggle-left { display: unset; }
+    .icon-tabler-toggle-right { display: none; }
+}

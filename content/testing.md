@@ -5,6 +5,9 @@ description: 只是一個很普通的測試區
 comments: false
 darft: true
 ---
+{{< spoiler "這還挺好用的" >}}
+
+
 > [!NOTE]
 > **補充資訊（藍色）：** 適合放背景知識、相關連結或讀者順帶了解的細節。
 

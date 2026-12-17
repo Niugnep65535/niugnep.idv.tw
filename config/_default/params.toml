@@ -74,3 +74,10 @@ SortBy              = "default"
 #        loading          = "lazy"
     # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
     # Copy the configurations you need from there and paste it here.
+
+
+[niugnep]  # 這裡是我私有的設定項目
+    festival = true
+    [niugnep.js]
+        head = ["loadFest.js"]
+        body = ["festival.js"]
