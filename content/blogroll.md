@@ -6,10 +6,25 @@ comments: false
 ---
 
 > Blogroll 是 blog（部落格）加上 roll（名冊）的意思，是早期部落格文化的重要元素；就像朋友會互相推薦私房好店一樣，部落格版主們也會推薦自己喜歡的部落格，幫助整個生態圈的大家一起成長！
->  
-> － [Wiwi.Blog](https://wiwi.blog)
+>
+> -- [Wiwi.Blog](https://wiwi.blog)
 
 這裡面也會放一些我覺得有意思的部落格，雖然也會放其它推薦的內容。非繁體中文內容會標示；註解基本由本人撰寫，主觀成分強，看看即可。
+
+<details close>
+<summary>如果你想把我加入到部落捲：</summary>
+
+可以使用 Markdown 語法：
+```md
+| [Niugnep 的小窩](https://niugnep.idv.tw) | 一個喜歡開源社群的國中生。 |
+```
+或是：
+```md
+* [Niugnep 的小窩](https://niugnep.idv.tw) ：一個喜歡開源社群的國中生。
+```
+{{< ruby text="路狗" tip="logo" >}}被我弄丟了，沒得放（
+
+</details>
 
 ## 個人部落格
 * [夜星見 — The Never Ending Dreaming](https://yoruhosimi.pixnet.net/blog/)：我媽吃灰的部落格 <!-- 等她的新部落格弄好就會刪掉這行 -->
@@ -31,6 +46,7 @@ comments: false
 * [羊毛的可愛小窩](https://yomo-kawaii.idv.tw/)：哇，真的是好可愛的羊毛（？）
 * [NudoBlog 小透明龍女](https://blog.nudoragon.com/)：第一印象只有 MtF 怎麼辦
 * [Ikuka 的第二個家](https://ikuka.blog/)：日文老師，感覺很酷
+* [yeh0315.blog](https://yeh0315blog.com/)：我真的不是大佬
 * [LemonJ.Blog](https://LemonJ.Blog)：「[終於](https://wiwi.blog/blogroll)」— Wiwi 官大為
 
 ## 並非部落格

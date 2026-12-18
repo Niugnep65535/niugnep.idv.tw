@@ -47,6 +47,7 @@ comments: false
 * 音樂重度依賴戶，曾經用 [ArchiveTune](https://github.com/rukamori/ArchiveTune) 聽出 1337 分鐘的成績。
 * Fossify 捐助者，購買了 [Fossify Thank You](https://www.fossify.org/apps/thank-you/)。
 * 技藝班學生。
+* 雙性戀。（不爽的話[出門右轉](https://ivonblog.com/)）
 * Arch Linux 使用者。（btw）
 
 我目前主要是以開源理念為主，而非自由軟體理念。此事我會在 2026 年度回顧提到。
