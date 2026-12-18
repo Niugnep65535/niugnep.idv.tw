@@ -3,7 +3,6 @@ title: 我的數位小窩
 date: 2026-12-17
 description: 如果把我們在網路上的平台、帳號等，都比做房子的一部分，那我們的房子有哪些房間呢？
 tags: ["網站", "個人隨筆"]
-draft: true
 ---
 剛剛突然有個想法：如果把我們在網路上的平台、帳號等，都比做房子的一部分，那我們的房子有哪些房間呢？
 
@@ -35,9 +34,8 @@ draft: true
 也就是[實驗室](https://lab.niugnep.idv.tw)。那個後來實驗爆炸了（指自製主題出一堆 bug），現在還在擱置。
 
 ## 百萬富翁
-按照這個邏輯，[龍女](https://nudoragon.com/)跟 [Wiwi](https://wiwi.blog/) 的家一定是超豪華的透天。他們可是有：
+按照這個邏輯，[龍女](https://nudoragon.com/)跟 [Wiwi](https://wiwi.blog/) 的家一定是超豪華的透天，因為他們都已經作到幾乎所有服務皆可自架。太多我就不列了。
 
-| 項目 | 龍女 | Wiwi |
-| :-- | :-- | :-- |
-| 客廳 | [NudoBlog](https://blog.nudoragon.com/) | [Wiwi.Blog](https://wiwi.blog/) |
-| 客廳 | [NudoBlog](https://blog.nudoragon.com/) | [Wiwi.Blog](https://wiwi.blog/) |
+說錯了，按照龍女的 Catodon 名稱[「龍女國之貓龍園」](https://catodon.nudoragon.com/)......
+
+原來是帝國啊，不早說（？）
