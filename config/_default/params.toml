@@ -77,7 +77,7 @@ SortBy              = "default"
 
 
 [niugnep]  # 這裡是我私有的設定項目
-    festival = true
-    [niugnep.js]
+    festival = true  # 切換「節慶特效」開關
+    [niugnep.js]  # 設定需要載入的 JavaScript（這不是應有的設計嗎）
         head = ["loadFest.js"]
         body = ["festival.js"]

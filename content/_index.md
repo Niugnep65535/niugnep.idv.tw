@@ -7,7 +7,11 @@
 > 距離 116 會考還有 <span id="fucking-cap-countdown"></span>。<br>
 > （116 年 5 月 15 日 ~ 16 日）
 
-<div id="countdown"></div>
+<!--
+> [!TIP] 我貌似不用考會考？
+> 基北區技優甄審將在 116 年 5 月 [placeholder] 日開放報名。<br>
+> （距離 116 會考還有 <span id="fucking-cap-countdown"></span>。）
+-->
 
 <script>
   const targetTime = new Date('2027-05-15T00:00:00+08:00').getTime();
