@@ -1,4 +1,4 @@
-# Niugnep 的小窩
+# Niugnep 的部落格
 *「人生路上難免迷茫，盡力做好自己就好。」*
 
 ---
@@ -39,7 +39,7 @@
   const timer = setInterval(updateCountdown, 1000);
 </script>
 
-這是我小窩的第 10 個版本。如果你不知道看啥，可以看看這些地方：  
+嗨！如果你不知道看啥，可以看看這些地方：  
 [關於](/about) / [部落捲](/blogroll) / [現狀](/now)
 
 也歡迎訂閱我的 RSS（[所有內容](/index.xml) / [僅部落格文章](/blog/index.xml) / [僅存檔點](/checkpoint/index.xml)），或是寄一封 [Email](mailto:penguin@niugnep.idv.tw)給我。（`penguin@niugnep.idv.tw`）

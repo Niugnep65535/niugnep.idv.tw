@@ -9,10 +9,10 @@ comments: false
 >
 >  -- 烏托邦 P[《落花後日談》](https://music.youtube.com/watch?v=4NDnWa2thYY)
 
-歡迎來到 Niugnep 的小窩！
+歡迎來到 Niugnep 的部落格！
 
 ## 關於本站
-本站點為 Niugnep 的個人生活隨筆、紀錄與抒發之地，同時作為 homepage 使用，如有冒犯到他人，請見諒。
+本站點為 Niugnep 的個人生活隨筆、紀錄與抒發之地，如有冒犯到他人，請見諒。
 
 本站點的部落格部份，主要撰寫以下內容：
  * 自由軟體：GNU/Linux 或者其它 FOSS 軟體的使用心得。
