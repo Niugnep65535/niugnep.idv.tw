@@ -6,7 +6,7 @@ description: 抵制 backlink 機器人的好方法
 ---
 太棒了，ㄊㄇㄉ我也都遇上了 bydfi.com 的員工。
 
-一開始是[龍女](https://nudoragon.com/)[提醒](https://catodon.nudoragon.com/notes/av0bfwbppmid002s)羊毛說它的網站有怪人：
+一開始是[龍女](https://nudoragon.com/)[提醒](https://catodon.nudoragon.com/notes/av0bfwbppmid002s)[羊毛](https://yomo-kawaii.idv.tw/)說它的網站有怪人：
 
 <img width="451" height="701" alt="image" src="https://github.com/user-attachments/assets/4f5c7514-464a-4a28-97cb-ecb5e0d8cbdc" />
 
