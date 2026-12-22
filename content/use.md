@@ -124,13 +124,13 @@ comments: false
 
 - [GitHub](https://github.com/)：我放棄思考了，這網站就是 GitHub 架的
 - [Codeberg](https://codeberg.org/)：專門放一些[必須證明自己沒用 AI](https://codeberg.org/Codeberg/org/commit/71149c7fc95ccfeae36109b5cddca339e4aa1473) 的專案，以及[上課時間寫的東西](https://codeberg.org/niugnep87/ciallo)
-- [Cloudflare](https://www.cloudflare.com/)：Internet 大善人，功德過滿，這網站就是用它託管的
+- [Cloudflare](https://www.cloudflare.com/)：Internet 大善人，功德過滿，這網域就是用它託管的
 - [~~Facebook~~](https://www.facebook.com/)：沒有留下的理由（已刪除）
 - [~~Instagram~~](https://www.instagram.com/)、[~~Threads~~](https://www.threads.com/)：偽人社群毋庸置疑（已移除）
 - [YouTube](https://www.youtube.com/)：比較少發片
 - [Gmail](https://mail.google.com/)：主要 Email 服務商，目前轉到幕後工作（Cloudflare Email Routing）我已經釋懷了（其實只是找不到替代方案）
 - [Resend](https://resend.com/)：每天 100 封額度還是很夠用的
-- [Martix.org](https://matrix.org/)：住在[別人家](https://element.nudoragon.com/)總感覺哪裡怪怪的（沒錯你可以用 NudoAuth 註冊龍女的 Matrix）
+- [Matrix.org](https://matrix.org/)：住在[別人家](https://element.nudoragon.com/)總感覺哪裡怪怪的（沒錯你可以用 NudoAuth 註冊龍女的 Matrix）
 - [g0v.social](https://g0v.social/)：[資工小廢物](https://g0v.social/@giveanornot)在用，然後我就跟著用了
 <!-- 給不認識 JN 跟龍女還來看原始碼的人：JN 真的自稱資工小廢物；NudoAuth 是龍女家裡所有服務的 SSO -->
 
