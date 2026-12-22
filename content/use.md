@@ -15,7 +15,7 @@ comments: false
 ### 🖥️ 電腦（x86）
 
 - **GIGABYTE G5 GE**：之後一段時間內能用的筆電就剩它了，很好用，但是貼牌機的 Linux 韌體拉完了
-- **Acer Aspire K50-10**：弄一弄我會給我媽
+- ~~**Acer Aspire K50-10**~~：給我媽了，Mint 推坑成功
 - **B360M Gaming HD**：暫時沒在用
 
 ### 📱 手機（AArch64）
@@ -36,7 +36,7 @@ comments: false
 
 ## 🖥️ 電腦軟體
 
-> 我的原則與 Wiwi 類似：可行前提下以 FOSS 與開放格式為主；無法使用自由軟體的工作項目，也盡力準備替代方案
+> 自從放棄純自由軟體之後，我就在 Arch 的基礎上，用了最不符合 Arch 使用者刻板印象=的 apps
 
 ### 🐧 作業系統
 
@@ -48,18 +48,19 @@ comments: false
 
 ### 🌏 瀏覽器
 
-- [Firefox](https://firefox.com/)：你說啥就是啥吧
-- [Chromium](https://www.chromium.org/)：只是拿來測試網站用的
+- [Firefox](https://firefox.com/)：我不管啊，習慣驅動（梅開三度）
 
 ### 📟 終端機與命令列工具
 
 - [btop](https://github.com/aristocratos/btop)：在終端機裡查看 CPU、記憶體和其他系統資源
-- [Neovim](https://neovim.io/)：方便的 Vim-like 終端機文字編輯器
+- [Vim](https://www.vim.org/)：改設定還是這玩意對味
+- [Node.js](https://nodejs.org/en)：現在知道為啥大家把它當明星捧了
 
 ### 📝 筆記與文字編輯器
 
 - [Kate](https://kate-editor.org/)：功能完整的文字編輯器
 - [Ghostwriter](https://ghostwriter.kde.org/)：專門寫 Markdown 的編輯器
+- [VS Code](https://code.visualstudio.com/)：我就用我就用
 
 ### 🌐 網路工具
 
@@ -86,15 +87,12 @@ comments: false
 ### 🧑‍💻 網站製作
 
 - [Hugo](https://gohugo.io/)：把 Markdown 直接轉換成靜態網站，這個網站就是 Hugo 架的
+- [Tailwind CSS](https://tailwindcss.com)：造現代網站最快的體驗，司機開慢點我暈車
 
 ### 🀄 輸入法
 
 - [Fcitx 5](https://fcitx-im.org/)：Linux 輸入法框架
 - [新酷音](https://github.com/chewing/libchewing)：注音輸入法
-
-### 🔊 音訊控制
-
-- [PulseAudio Volume Control（pavucontrol）](https://freedesktop.org/software/pulseaudio/pavucontrol/)：管理音訊輸出、輸入與音量
 
 ---
 
@@ -124,14 +122,17 @@ comments: false
 
 ### 🆓 其他免費服務
 
-- [GitHub](https://github.com/)：好用的程式碼平台
-- [Codeberg](https://codeberg.org/)：不夠穩定
+- [GitHub](https://github.com/)：我放棄思考了，這網站就是 GitHub 架的
+- [Codeberg](https://codeberg.org/)：專門放一些[必須證明自己沒用 AI](https://codeberg.org/Codeberg/org/commit/71149c7fc95ccfeae36109b5cddca339e4aa1473) 的專案，以及[上課時間寫的東西](https://codeberg.org/niugnep87/ciallo)
 - [Cloudflare](https://www.cloudflare.com/)：Internet 大善人，功德過滿，這網站就是用它託管的
 - [~~Facebook~~](https://www.facebook.com/)：沒有留下的理由（已刪除）
 - [~~Instagram~~](https://www.instagram.com/)、[~~Threads~~](https://www.threads.com/)：偽人社群毋庸置疑（已移除）
 - [YouTube](https://www.youtube.com/)：比較少發片
 - [Gmail](https://mail.google.com/)：主要 Email 服務商，目前轉到幕後工作（Cloudflare Email Routing）我已經釋懷了（其實只是找不到替代方案）
-- [Resend](https://resend.com/)：每個月 100 封額度還是很夠用的
+- [Resend](https://resend.com/)：每天 100 封額度還是很夠用的
+- [Martix.org](https://matrix.org/)：住在[別人家](https://element.nudoragon.com/)總感覺哪裡怪怪的（沒錯你可以用 NudoAuth 註冊龍女的 Matrix）
+- [g0v.social](https://g0v.social/)：[資工小廢物](https://g0v.social/@giveanornot)在用，然後我就跟著用了
+<!-- 給不認識 JN 跟龍女還來看原始碼的人：JN 真的自稱資工小廢物；NudoAuth 是龍女家裡所有服務的 SSO -->
 
 ### 💸 其他付費服務
 
@@ -139,7 +140,7 @@ comments: false
 
 - [~~臺灣吧會員~~](https://www.youtube.com/@TaiwanBar)：中國史很好看，推（已退訂）
 - [~~ChatGPT Plus~~](https://chatgpt.com/zh-Hant/pricing/)：偏貴但不錯（已退訂）
-- [~~YouTube Premium~~](https://www.youtube.com/watch?v=dQw4w9WgXcQ)：我以前是韭菜（已覺醒＋退訂）
+- [~~YouTube Premium~~](https://www.youtube.com/watch?v=dQw4w9WgXcQ)：我長大了（已覺醒＋退訂）
 
 ---
 
@@ -164,9 +165,11 @@ comments: false
 
 ### 🌐 網路與網際網路相關
 
-- [Firefox](https://firefox.com)：你說啥就是啥吧
+- [Firefox](https://firefox.com)：不用 Fennec 我是智障
+- [NewPipe](https://newpipe.net/)：YouTube clients 中的唯一真神
 - [PipePipe](https://github.com/InfinityLoop1308/PipePipe)：長出 BiliBili 跟 NicoNico 支援，以及 SponsorBlock 的 NewPipe
 - [ArchiveTune](https://github.com/rukamori/ArchiveTune)：YouTube Music 的超漂亮前端，被 OpenTune 抄了之後[撅](https://github.com/github/dmca/blob/master/2026/08/2026-08-25-archivetune.md)[死](https://github.com/Arturo254/OpenTune)對方的那個 <!-- 給沒看過倉庫的冒險勇者：OpenTune 被 DMCA 申訴成功，逃到了 Codeberg，不太老實呢 -->
+- [Element X](https://f-droid.org/en/packages/io.element.android.x/)：Matrix 官方御用前端
 
 ### 🀄 輸入法
 
@@ -178,6 +181,5 @@ comments: false
 - [Organic Maps](https://organicmaps.app/)：離線地圖真香
 - [Termux](https://termux.dev/)：給 Android 用的終端機環境，能跑 GNU Coreutils
 - [VLC](https://www.videolan.org/vlc/)：看影片很棒，聽音樂很怪
-- [Secure Camera](https://github.com/GrapheneOS/Camera)：GrapheneOS 唯一好看又好用的軟體
 - [Xed-Editor](https://github.com/Xed-Editor/Xed-Editor)：與 Linux Mint 的 Xed 淵源未知，好用就對了
 - [ReFra](https://github.com/IacobIonut01/ReFra)：有 Google 相簿那味的相簿軟體，幾乎每個版本都有不同的 bug，好用但是難用
