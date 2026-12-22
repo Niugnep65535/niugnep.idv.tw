@@ -1,6 +1,6 @@
 ---
 title: Niugnep 的近況
-date: 2026-12-２２
+date: 2026-12-22
 draft: false
 comments: false
 ---
