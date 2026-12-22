@@ -48,7 +48,7 @@ toomuch    = "你知道的太多了"
 
 [footer]
     builtWith  = "使用 {{ .Generator }} 建立"
-    designedBy = "主題 {{ .Theme }} 由 {{ .DesignedBy }} 設計"
+    designedBy = "基於 {{ .DesignedBy }} 的主題「{{ .Theme }}」"
 
 [cookies]
     title             = "Cookie 同意"
