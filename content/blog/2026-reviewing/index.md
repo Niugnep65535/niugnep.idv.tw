@@ -3,8 +3,7 @@ title: Free as in Freedom —— Niugnep 的 2026 回顧
 image: Screenshot_20261204_181506.png
 description: 一年又過去了，我成長了多少？
 date: 2026-12-25
-tags: ["個人隨筆", "年度回顧"]
-draft: true
+tags: ["個人隨筆", "年度回顧"] 
 ---
 > [!IMPORTANT]
 > 給我自己以及各位冒險者：本文還未完工，預計聖誕節發布。屆時會刪掉這段。
@@ -101,6 +100,8 @@ draft: true
 
 甚至我去 [IndiePing](https://indieping.giveanornot.com/) 自搜都能找到 [ttheng](https://microblog.ttheng.com/)、[ordinarykuma](https://ordinarykuma.bearblog.dev/)、[Pront](https://prontlin.com/) 有發現我。
 
+甚至，不只如此。我貌似也變得更加出名了。具體什麼程度呢？[來自{{< ruby text="~~`馬賽克`~~" tip="不要問" >}}的合作信!](https://wiwi.love/#f592)
+
 非常感謝他們！
 
 （也有點意外，Niugnep 是企鵝 penguin 倒過來寫，理論上是菜市場名，結果台灣居然沒幾個跟我 ID 重複的）
@@ -121,7 +122,7 @@ draft: true
 ## 願景
 2027 的願景......我也是真的不知道。
 
-大概就是希望考上某某高工、租一台 gateway，以及希望自己能夠維持[改善的生活習慣](https://niugnep.idv.tw/blog/refresh-my-life/)吧。
+大概就是希望考上某某高工、租一台 gateway & ups，以及希望自己能夠維持[改善的生活習慣](https://niugnep.idv.tw/blog/refresh-my-life/)吧。
 
 最後也希望 2027 能成為[「Year of Linux Desktop」](https://yearofthelinuxdesktop.net/)，就像社群的慣例那樣。
 
