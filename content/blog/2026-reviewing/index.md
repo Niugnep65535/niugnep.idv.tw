@@ -5,9 +5,6 @@ description: 一年又過去了，我成長了多少？
 date: 2026-12-25
 tags: ["個人隨筆", "年度回顧"] 
 ---
-> [!IMPORTANT]
-> 給我自己以及各位冒險者：本文還未完工，預計聖誕節發布。屆時會刪掉這段。
-
 （記得[以前](https://mamegoodbean.pixnet.net/blog/posts/16024943001)聖誕節還只會發制障文）
 
  > [!NOTE]
