@@ -21,8 +21,6 @@ comments: false
  
 本站透過 Hugo 架設，使用 Stack 主題。
 
-本站重構尚未完成，敬請期待。
-
 所有文章基於 CC BY-SA 4.0 發布，在標注作者的前提下允許改作、引用或商業使用。但我並不喜歡全文搬運。
 
 如果想要，也請訂閱本站的RSS。（[所有內容](/index.xml) / [僅部落格文章](/blog/index.xml) / [僅存檔點](/checkpoint/index.xml)）
@@ -45,6 +43,7 @@ comments: false
 * 技藝班學生。
 * 雙性戀。（不爽的話[出門右轉](https://ivonblog.com/)）
 * Arch Linux 使用者。（btw）
+* [「龍女國之貓龍園」](https://catodon.nudoragon.com/)[第一位男性成員](https://catodon.nudoragon.com/@Niugnep_Hsueh)
 
 我目前主要是以開源理念為主，而非自由軟體理念。此事我會在 2026 年度回顧提到。
 
@@ -59,7 +58,7 @@ comments: false
  * Bluesky：[@niugnep.idv.tw](https://bsky.app/profile/niugnep.idv.tw)
  * X：[@niugnep87](https://x.com/niugnep87)
  * Matrix：[@niugnep65535:matrix.org](https://matrix.to/#/@niugnep65535:matrix.org)
- 
+ * Mastodon：[@niugnep@g0v.social](https://g0v.social/@niugnep) / [@Niugnep_Hsueh@catodon.nudoragon.com](https://catodon.nudoragon.com/@Niugnep_Hsueh)
 
 因為我不想變成[殭屍](https://wiwi.blog/blog/meta-ai-cloning-patent)，本人已經將Meta帳號停用或刪除。任何宣稱是我的Meta相關帳號都是假的 / 沒清乾淨的分帳。
 
