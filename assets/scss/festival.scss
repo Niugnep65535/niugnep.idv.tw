@@ -20,3 +20,7 @@
     .icon-tabler-toggle-left { display: unset; }
     .icon-tabler-toggle-right { display: none; }
 }
+
+[data-festival=false] #newyear-fireworks-canvas {
+    display: none;
+}
