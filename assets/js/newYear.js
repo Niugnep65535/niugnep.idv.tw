@@ -51,8 +51,13 @@
       }
     }
 
-    let animationId;
+    let animationId = null;
+    let timer = null;
+    let isPaused = false;
+
     function animate() {
+      if (isPaused) return;
+
       // 使用透明淡出產生殘影，不會蓋掉網頁原本的背景色或背景圖
       ctx.globalCompositeOperation = 'destination-out';
       ctx.fillStyle = 'rgba(0, 0, 0, 0.2)';
@@ -85,25 +90,67 @@
       animationId = requestAnimationFrame(animate);
     }
 
-    // 每隔 0.8 秒放一發
-    const timer = setInterval(() => {
-      const x = Math.random() * canvas.width;
-      const y = Math.random() * (canvas.height * 0.6) + canvas.height * 0.1;
-      createFirework(x, y);
-    }, 800);
+    function startLoops() {
+      if (timer === null) {
+        timer = setInterval(() => {
+          const x = Math.random() * canvas.width;
+          const y = Math.random() * (canvas.height * 0.6) + canvas.height * 0.1;
+          createFirework(x, y);
+        }, 800);
+      }
+
+      if (animationId === null) {
+        isPaused = false;
+        animationId = requestAnimationFrame(animate);
+      }
+    }
+
+    function pauseLoops() {
+      isPaused = true;
+
+      if (timer !== null) {
+        clearInterval(timer);
+        timer = null;
+      }
+
+      if (animationId !== null) {
+        cancelAnimationFrame(animationId);
+        animationId = null;
+      }
+    }
+
+    function handleVisibilityChange() {
+      if (document.hidden) {
+        pauseLoops();
+      } else {
+        // 避免切回來瞬間累積多餘殘影，順便補放一發
+        createFirework(
+          Math.random() * canvas.width,
+          Math.random() * (canvas.height * 0.5) + canvas.height * 0.1
+        );
+        startLoops();
+      }
+    }
+
+    document.addEventListener('visibilitychange', handleVisibilityChange);
 
     // 進場先放兩發
     createFirework(canvas.width * 0.3, canvas.height * 0.3);
     createFirework(canvas.width * 0.7, canvas.height * 0.35);
 
-    animate();
+    if (document.hidden) {
+      pauseLoops();
+    } else {
+      startLoops();
+    }
 
     // 順便掛一個關閉方法到 window，方便你之後想手動關掉煙火
     window.stopNewYearFireworks = function () {
-      clearInterval(timer);
-      cancelAnimationFrame(animationId);
+      pauseLoops();
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
       window.removeEventListener('resize', resizeCanvas);
       canvas.remove();
+      delete window.stopNewYearFireworks;
     };
   }
 
