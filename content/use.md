@@ -115,10 +115,15 @@ comments: false
 
 ### 🏠 自架服務
 
-> 台電老是跳電把我伺服器關掉，暫時不弄自架了
+> 向死而生。
 
-- ~~[Nextcloud](https://nextcloud.com/)~~：全家桶式的雲端硬碟，非常好用（已關閉）
-- ~~[Gitea](https://about.gitea.com/)~~：自架 Git 程式碼庫，部落格原始碼就在這上面（已關閉）
+- [Nextcloud](https://nextcloud.com/)：全家桶式的雲端硬碟，非常好用
+- [Gitea](https://about.gitea.com/)：自架 Git 程式碼庫，部落格原始碼還沒搬（其實只是怕搬走就會常常斷線）
+- ~~[Zitadel SSO](https://zitadel.com/)~~：已經遷移到 Authentik
+- [Authentik](https://goauthentik.io/)：其實也沒有比較好操作...
+- [Ntfy](https://ntfy.sh/)：非常方便的通知推送工具
+- [Uptime Kuma](https://uptime.kuma.pet/)：很方便的服務狀態儀表板
+- [Catodon](https://why.catodon.rocks/)：功能一大堆的聯邦網路 server
 
 ### 🆓 其他免費服務
 

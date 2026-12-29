@@ -58,7 +58,10 @@ comments: false
  * Bluesky：[@niugnep.idv.tw](https://bsky.app/profile/niugnep.idv.tw)
  * X：[@niugnep87](https://x.com/niugnep87)
  * Matrix：[@niugnep65535:matrix.org](https://matrix.to/#/@niugnep65535:matrix.org)
- * Mastodon：[@niugnep@g0v.social](https://g0v.social/@niugnep) / [@Niugnep_Hsueh@catodon.nudoragon.com](https://catodon.nudoragon.com/@Niugnep_Hsueh)
+ * 聯邦網路：
+   * 宇宙小酒館 - [@niugnep@g0v.social](https://g0v.social/@niugnep)
+   * 龍女國之貓龍園 - [@Niugnep_Hsueh@catodon.nudoragon.com](https://catodon.nudoragon.com/@Niugnep_Hsueh)
+   * 個人實例 - [@penguin@social.niugnep.idv.tw](https://social.niugnep.idv.tw/@penguin)
 
 因為我不想變成[殭屍](https://wiwi.blog/blog/meta-ai-cloning-patent)，本人已經將Meta帳號停用或刪除。任何宣稱是我的Meta相關帳號都是假的 / 沒清乾淨的分帳。
 
