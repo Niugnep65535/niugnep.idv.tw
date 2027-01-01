@@ -1,7 +1,6 @@
 ---
 title: 兩個 YouTube 腳本
 date: 2026-12-24
-description: 我只是懶得放 GreasyFork
 tags: []  # 誰說一定要放標籤
 ---
 因為我很不喜歡首頁送上的史，而且很反感 `si`，所以整出了這倆。

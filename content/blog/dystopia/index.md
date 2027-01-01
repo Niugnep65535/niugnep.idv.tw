@@ -1,7 +1,6 @@
 ---
 title: 反烏托邦是反烏托邦對立面
 image: dystopia.png
-description: Wiwi 說過兩次 Google AI 模式，然後我今天也來嘲笑了。
 date: 2026-11-19
 tags: ["科技", "網路文化"]
 ---

@@ -1,7 +1,6 @@
 ---
 title: 本網站即將移除Giscus
 image: 
-description: 我其實有想讓我的網頁能達到100%自由，但是那不太可能。
 date: 2026-08-21
 tags: ["部落格", "隱私"]
 draft: false

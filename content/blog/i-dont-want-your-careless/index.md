@@ -1,7 +1,6 @@
 ---
 title: 我不想要你的 Careless
 image: fuck-careless.png
-description: FUCK YOU CARELESS MAILS
 date: 2026-11-13
 tags: ["隱私"]
 ---

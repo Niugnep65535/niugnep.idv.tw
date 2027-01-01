@@ -1,80 +1,31 @@
-# Pages placed under these sections will be shown on homepage and archive page.
-mainSections = ["blog"]
-# Output page's full content in RSS.
-rssFullContent = true
-favicon        = "img/favicon.png"
-tags = true
-# Accepted values: "default", "lastmod"
-# default = see https://gohugo.io/quick-reference/glossary/#default-sort-order
-# lastmod = sort by last modified date, in descending order
-SortBy              = "default"
+# Hextra settings
+dateFormat = "2006-01-02"
+
+[navbar]
+    displayTitle = true
+    displayLogo = false
+    width = "wide"
+
+[theme]
+    default = "system"
+    displayToggle = true
 
 [footer]
-    since      = 2026
-    customText = ""
+    displayPoweredBy = false
 
-[dateFormat]
-    published   = ":date_full"
-    lastUpdated = ":date_full"
+[search]
+    enable = true
 
-[sidebar]
-    emoji    = "🐧"
-    subtitle = "人生路上難免迷茫，盡力做好自己就好。"
-    avatar   = "img/avatar.png"
+[blog.list]
+    pagerSize = 10
+    displayTags = true
 
-[article]
-    headingAnchor = false
-    math          = false
-    readingTime   = true
+[highlight]
+    [highlight.copy]
+        enable = true
 
-    [article.license]
-        enabled = true
-        default = "基於 CC BY-SA 4.0 授權"
-
-    [article.alertIcon]
-        note      = "󰋽"
-        tip       = "󰛩"
-        important = "󰨄"
-        warning   = ""
-        caution   = "󰳦"
-
-[widgets]
-    homepage = [
-        { type = "tag-cloud", params = { limit = 10 } },
-    ]
-    page     = [
-        { type = "toc" },
-    ]
-
-[opengraph.twitter]
-    site = ""
-    card = "summary_large_image"
-
-[colorScheme]
-    toggle  = true
-    default = "auto"
-
-## Comments
 [comments]
-    enabled  = true
-    provider = "custom"
-#    [comments.giscus]
-#        repo             = "Niugnep65535/blog-comments"
-#        repoID           = "R_kgDORI815g"
-#        category         = "Announcements"
-#        categoryID       = "DIC_kwDORI815s4C82_p"
-#        mapping          = "pathname"
-#        lightTheme       = "light"
-#        darkTheme        = "dark_dimmed"
-#        reactionsEnabled = 1
-#        emitMetadata     = 0
-#        inputPosition    = "top"
-#        lang             = "zh-TW"
-#        strict           = 0
-#        loading          = "lazy"
-    # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
-    # Copy the configurations you need from there and paste it here.
-
+    enable = false
 
 [niugnep]  # 這裡是我私有的設定項目
     festival = true  # 切換「節慶特效」開關

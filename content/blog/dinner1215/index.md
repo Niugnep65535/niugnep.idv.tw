@@ -2,7 +2,6 @@
 title: 感謝新北市請我吃飯awa
 date: 2026-12-15
 tags: ["技能競賽"]
-description: 真好吃
 image: 2026-12-15-14-44-59-466.jpg
 comments: false
 ---

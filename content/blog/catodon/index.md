@@ -1,6 +1,5 @@
 ---
 title: Catodon / 重回自架
-description: 我回來了！
 date: 2026-12-27
 image: Screenshot_20261227_223646.png
 ---

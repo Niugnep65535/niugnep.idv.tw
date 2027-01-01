@@ -1,5 +1,7 @@
 module github.com/CaiJimmy/hugo-theme-stack-starter
 
-go 1.17
+go 1.21
 
-require github.com/CaiJimmy/hugo-theme-stack/v4 v4.0.4 // indirect
+require (
+	github.com/imfing/hextra v0.13.1 // indirect
+)

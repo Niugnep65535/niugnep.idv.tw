@@ -1,7 +1,6 @@
 ---
 title: .idv.tw
 date: 2026-12-19
-description: 該說是同病相憐嗎？
 image: q.png
 tags: ["網路文化", "部落格"]
 ---

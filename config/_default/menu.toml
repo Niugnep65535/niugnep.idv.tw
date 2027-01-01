@@ -1,97 +1,66 @@
-# config/_default/menus.toml
-
 [[main]]
     identifier = "about"
     name = "我是誰"
-    url = "/about"
-    weight = 1
-    [main.params]
-        icon = "user"
+    pageRef = "/about"
+    weight = 2
 
 [[main]]
     identifier = "now"
     name = "近況"
-    url = "/now"
-    weight = 2
-    [main.params]
-        icon = "hourglass"
+    pageRef = "/now"
+    weight = 3
 
 [[main]]
     identifier = "blog"
-    name = "所有文章"
-    url = "/blog"
-    weight = 3
-    [main.params]
-        icon = "article"
+    name = "文章"
+    pageRef = "/blog"
+    weight = 1
 
 [[main]]
-    identifier = "note"
+    identifier = "docs"
     name = "筆記"
-    url = "/note"
+    pageRef = "/docs"
     weight = 4
-    [main.params]
-        icon = "notebook"
 
 [[main]]
     identifier = "blogroll"
     name = "部落捲"
-    url = "/blogroll"
+    pageRef = "/blogroll"
     weight = 5
-    [main.params]
-        icon = "link"
-
-[[main]]
-    identifier = "guestbook"
-    name = "誰來我家"
-    url = "/guestbook"
-    weight = 6
-    [main.params]
-        icon = "messages"
 
 [[main]]
     identifier = "use"
     name = "用的"
-    url = "/use"
+    pageRef = "/use"
     weight = 7
-    [main.params]
-        icon = "device-laptop"
 
-[[social]]
+[[main]]
     identifier = "github"
-    name       = "GitHub"
-    url        = "https://github.com/Niugnep65535"
+    name = "GitHub"
+    url = "https://github.com/Niugnep65535"
+    weight = 8
+    [main.params]
+        icon = "github"
 
-    [social.params]
-        icon = "brand-github"
+[[main]]
+    identifier = "mastodon"
+    name = "Mastodon"
+    url = "https://g0v.social/@niugnep"
+    weight = 10
+    [main.params]
+        icon = "mastodon"
 
-[[social]]
-    identifier = "x"
-    name       = "X"
-    url        = "https://x.com/niugnep87"
-
-    [social.params]
-        icon = "brand-x"
-
-[[social]]
-    identifier = "bluesky"
-    name       = "Bluesky"
-    url        = "https://bsky.app/profile/niugnep.idv.tw"
-
-    [social.params]
-        icon = "brand-bluesky"
-
-[[social]]
-    identifier = "inbox"
-    name       = "收件匣"
-    url        = "https://s.niugnep.idv.tw"
-
-    [social.params]
-        icon = "inbox"
-
-[[social]]
+[[main]]
     identifier = "youtube"
-    name       = "YouTube"
-    url        = "https://www.youtube.com/@StupidestJack"
+    name = "YouTube"
+    url = "https://www.youtube.com/@StupidestJack"
+    weight = 12
+    [main.params]
+        icon = "youtube"
 
-    [social.params]
-        icon = "brand-youtube"
+[[main]]
+    identifier = "search"
+    name = "搜尋"
+    weight = 13
+    [main.params]
+        type = "search"

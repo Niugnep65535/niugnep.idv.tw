@@ -1,7 +1,6 @@
 ---
 title: 這些特效我全都要
 date: 2026-12-17
-description: "這麼多特效加滿，這在 Facebook 想都不敢想"
 image: 404.png
 tags: ["網站", "部落格"]
 ---

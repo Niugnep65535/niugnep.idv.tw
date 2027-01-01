@@ -1,6 +1,5 @@
 ---
 title: 現在的網站真的有點肥啊，JS濫用之術
-description: 實不相瞞，我也是Ivon的部落格讀者。 
 date: 2026-05-10
 tags: ["網站", "科技"]
 draft: false
@@ -12,7 +11,7 @@ draft: false
  
 我也有差不多的感覺。  
 Just like [this](https://how-i-experience-web-today.com/)，廣告一堆沒有有用的訊息。  
-最好笑的是為什麼會在YouTube下載器的網站裡面放那種「你好，我在找一個人做\[__\]」的廣告...
+最好笑的是為什麼會在YouTube下載器的網站裡面放那種「你好，我在找一個人做`[__]`」的廣告...
 
 當然我可沒資格讓大家都不用JavaScript，我自己的[這個站](#)就使用JS用到很頻繁。  
 不過我只用了三個自建JS文件，一個外部JS文件：

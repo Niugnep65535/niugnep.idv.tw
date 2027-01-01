@@ -1,7 +1,6 @@
 ---
 title: 還好我有來技能競賽 feat. BlogBlogParty 13
 date: 2026-12-21
-description: 超爽
 # image: gunmu
 tags: ["技能競賽", "BlogBlog 同樂會"]
 ---

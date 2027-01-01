@@ -1,0 +1,16 @@
+{{ $limit := .Get "limit" | default 5 }}
+{{ $pages := where site.RegularPages "Section" "blog" }}
+
+<div class="hx-mt-4 hx-grid hx-grid-cols-1 hx-gap-4">
+  {{ range first $limit $pages.ByDate.Reverse }}
+    <a href="{{ .RelPermalink }}" class="hx-block hx-rounded-lg hx-border hx-border-gray-200 dark:hx-border-neutral-800 hx-p-4 hx-transition-colors hover:hx-bg-gray-50 dark:hover:hx-bg-neutral-900">
+      <div class="hx-flex hx-justify-between hx-items-baseline">
+        <span class="hx-font-semibold hx-text-lg hx-text-gray-900 dark:hx-text-gray-100">{{ .Title }}</span>
+        <span class="hx-text-sm hx-text-gray-500 dark:hx-text-gray-400">{{ .Date.Format "2006-01-02" }}</span>
+      </div>
+      {{ with .Summary }}
+        <p class="hx-mt-1 hx-text-sm hx-text-gray-600 dark:hx-text-gray-300 hx-line-clamp-2">{{ . | plainify }}</p>
+      {{ end }}
+    </a>
+  {{ end }}
+</div>

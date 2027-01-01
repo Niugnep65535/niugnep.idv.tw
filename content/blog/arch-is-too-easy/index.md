@@ -2,7 +2,6 @@
 title: 太好裝了已經不潮啦
 date: 2026-12-31
 image: Screenshot_20261231_191532.png
-description: 反正我繼續用
 ---
 [#734](https://wiwi.love/#f734) [niugnep](https://niugnep.idv.tw/blog/i-use-arch-btw/) `209ee8b`
 路過看到有人在白板寫I use Arch btw哈哈哈  

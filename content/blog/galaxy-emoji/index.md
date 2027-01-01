@@ -1,7 +1,6 @@
 ---
 title: 沒見過這麼醜的Emojis!
 image: bullst-emoji.jpg
-description: 用三星的都知道，三星造了自己的Emoji字體。我最受不了三星的就是這點。
 date: 2026-06-25
 tags: ["科技"]
 draft: false

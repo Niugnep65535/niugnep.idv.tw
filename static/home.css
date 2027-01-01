@@ -1,0 +1,21 @@
+@keyframes fadeIn {
+  0% {
+    opacity: 1;
+  }
+  49% {
+    transform: translateY(-1em);
+    opacity: 0;
+  }
+  51% {
+    transform: translateY(1em);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+#home-greeting {
+  animation: fadeIn 1s ease-in-out infinite;
+  animation-play-state: paused;
+}

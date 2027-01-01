@@ -1,7 +1,6 @@
 ---
 title: 重整自己的生活
 image: worse-screen-time.png
-description: 這陣子我的狀況開始不對勁。
 date: 2026-11-06
 tags: ["生活", "個人隨筆"]
 ---
