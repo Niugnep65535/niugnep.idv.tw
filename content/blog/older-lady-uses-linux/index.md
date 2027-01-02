@@ -14,7 +14,7 @@ date: 2027-01-02
 
 而且，你，就是在說你，為什麼要用 Windows / macOS！？
 
-![](https://ave-mujica-images.pages.dev/assets/%E7%82%BA%E4%BB%80%E9%BA%BC%E8%A6%81%E6%BC%94%E5%A5%8F%E6%98%A5%E6%97%A5%E5%BD%B1!_1-Bud54sCp.jpg)
+![為什麼要演奏春日影](https://ave-mujica-images.pages.dev/assets/%E7%82%BA%E4%BB%80%E9%BA%BC%E8%A6%81%E6%BC%94%E5%A5%8F%E6%98%A5%E6%97%A5%E5%BD%B1!_1-Bud54sCp.jpg)
 
 ## 其它選項
 我是有意挑 Mint 的，因為：
